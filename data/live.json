@@ -1,1 +1,888 @@
-{"updated":null,"teams":{}}
+{
+ "updated": "2026-12-01T17:38:57.346Z",
+ "source": "ESPN public site API",
+ "teams": {
+  "celtics": {
+   "record": "13-8",
+   "standing": "2nd in Atlantic Division",
+   "last": {
+    "id": "401910065",
+    "date": "2026-12-01T01:00Z",
+    "week": null,
+    "state": "post",
+    "detail": "Final",
+    "a": {
+     "abbr": "BOS",
+     "name": "Celtics",
+     "score": 125
+    },
+    "h": {
+     "abbr": "DAL",
+     "name": "Mavericks",
+     "score": 101
+    },
+    "tv": "KFAA-TV",
+    "venue": "American Airlines Center",
+    "link": "https://www.espn.com/nba/game/_/gameId/401910065/celtics-mavericks"
+   },
+   "upcoming": [
+    {
+     "id": "401910078",
+     "date": "2026-12-03T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/2 - 7:30 PM EST",
+     "a": {
+      "abbr": "CHA",
+      "name": "Hornets",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910078/hornets-celtics"
+    },
+    {
+     "id": "401909452",
+     "date": "2026-12-06T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/5 - 7:30 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "DET",
+      "name": "Pistons",
+      "score": null
+     },
+     "tv": "Prime Video",
+     "venue": "Little Caesars Arena",
+     "link": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons"
+    },
+    {
+     "id": "401910098",
+     "date": "2026-12-13T20:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/13 - 3:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "BKN",
+      "name": "Nets",
+      "score": null
+     },
+     "tv": "DAZN (YES)",
+     "venue": "Barclays Center",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets"
+    },
+    {
+     "id": "401910107",
+     "date": "2026-12-15T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/14 - 7:30 PM EST",
+     "a": {
+      "abbr": "WSH",
+      "name": "Wizards",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "MNMT",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
+    }
+   ],
+   "results": [
+    {
+     "date": "2026-10-20T19:00Z",
+     "week": null,
+     "opp": "DET",
+     "home": false,
+     "us": 113,
+     "them": 121
+    },
+    {
+     "date": "2026-10-23T23:00Z",
+     "week": null,
+     "opp": "NY",
+     "home": true,
+     "us": 107,
+     "them": 103
+    },
+    {
+     "date": "2026-10-26T23:30Z",
+     "week": null,
+     "opp": "CHI",
+     "home": true,
+     "us": 134,
+     "them": 99
+    },
+    {
+     "date": "2026-10-27T23:30Z",
+     "week": null,
+     "opp": "BKN",
+     "home": true,
+     "us": 125,
+     "them": 124,
+     "ot": "OT"
+    },
+    {
+     "date": "2026-10-30T23:30Z",
+     "week": null,
+     "opp": "CHI",
+     "home": true,
+     "us": 125,
+     "them": 111
+    },
+    {
+     "date": "2026-11-01T20:30Z",
+     "week": null,
+     "opp": "ORL",
+     "home": false,
+     "us": 108,
+     "them": 97
+    },
+    {
+     "date": "2026-11-03T01:30Z",
+     "week": null,
+     "opp": "HOU",
+     "home": false,
+     "us": 93,
+     "them": 109
+    },
+    {
+     "date": "2026-11-05T00:30Z",
+     "week": null,
+     "opp": "MIL",
+     "home": true,
+     "us": 109,
+     "them": 102
+    },
+    {
+     "date": "2026-11-07T00:00Z",
+     "week": null,
+     "opp": "CHA",
+     "home": false,
+     "us": 119,
+     "them": 80
+    },
+    {
+     "date": "2026-11-09T01:00Z",
+     "week": null,
+     "opp": "MIL",
+     "home": false,
+     "us": 117,
+     "them": 97
+    },
+    {
+     "date": "2026-11-11T01:00Z",
+     "week": null,
+     "opp": "PHI",
+     "home": false,
+     "us": 123,
+     "them": 101
+    },
+    {
+     "date": "2026-11-12T00:00Z",
+     "week": null,
+     "opp": "TOR",
+     "home": false,
+     "us": 98,
+     "them": 93
+    },
+    {
+     "date": "2026-11-15T23:00Z",
+     "week": null,
+     "opp": "DAL",
+     "home": true,
+     "us": 131,
+     "them": 94
+    },
+    {
+     "date": "2026-11-17T00:00Z",
+     "week": null,
+     "opp": "ORL",
+     "home": true,
+     "us": 105,
+     "them": 115
+    },
+    {
+     "date": "2026-11-19T02:30Z",
+     "week": null,
+     "opp": "DEN",
+     "home": false,
+     "us": 101,
+     "them": 105
+    },
+    {
+     "date": "2026-11-22T03:00Z",
+     "week": null,
+     "opp": "SAC",
+     "home": false,
+     "us": 96,
+     "them": 97
+    },
+    {
+     "date": "2026-11-23T01:30Z",
+     "week": null,
+     "opp": "GS",
+     "home": false,
+     "us": 87,
+     "them": 88
+    },
+    {
+     "date": "2026-11-25T01:00Z",
+     "week": null,
+     "opp": "WSH",
+     "home": false,
+     "us": 131,
+     "them": 116
+    },
+    {
+     "date": "2026-11-28T01:00Z",
+     "week": null,
+     "opp": "ATL",
+     "home": true,
+     "us": 86,
+     "them": 87
+    },
+    {
+     "date": "2026-11-29T21:00Z",
+     "week": null,
+     "opp": "SA",
+     "home": false,
+     "us": 105,
+     "them": 126
+    },
+    {
+     "date": "2026-12-01T01:00Z",
+     "week": null,
+     "opp": "DAL",
+     "home": false,
+     "us": 125,
+     "them": 101
+    }
+   ]
+  },
+  "patriots": {
+   "record": "6-5",
+   "standing": "2nd in AFC East",
+   "last": {
+    "id": "401873093",
+    "date": "2026-11-29T21:05Z",
+    "week": 12,
+    "state": "post",
+    "detail": "Final",
+    "a": {
+     "abbr": "NE",
+     "name": "Patriots",
+     "score": 35
+    },
+    "h": {
+     "abbr": "LAC",
+     "name": "Chargers",
+     "score": 10
+    },
+    "tv": "CBS",
+    "venue": "SoFi Stadium",
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers"
+   },
+   "upcoming": [
+    {
+     "id": "401873105",
+     "date": "2026-12-06T21:25Z",
+     "week": 13,
+     "state": "pre",
+     "detail": "12/6 - 4:25 PM EST",
+     "a": {
+      "abbr": "BUF",
+      "name": "Bills",
+      "score": null
+     },
+     "h": {
+      "abbr": "NE",
+      "name": "Patriots",
+      "score": null
+     },
+     "tv": "CBS",
+     "venue": "Gillette Stadium",
+     "link": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots"
+    },
+    {
+     "id": "401873109",
+     "date": "2026-12-11T01:15Z",
+     "week": 14,
+     "state": "pre",
+     "detail": "12/10 - 8:15 PM EST",
+     "a": {
+      "abbr": "MIN",
+      "name": "Vikings",
+      "score": null
+     },
+     "h": {
+      "abbr": "NE",
+      "name": "Patriots",
+      "score": null
+     },
+     "tv": "Prime Video",
+     "venue": "Gillette Stadium",
+     "link": "https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots"
+    },
+    {
+     "id": "401873139",
+     "date": "2026-12-22T01:15Z",
+     "week": 15,
+     "state": "pre",
+     "detail": "12/21 - 8:15 PM EST",
+     "a": {
+      "abbr": "NE",
+      "name": "Patriots",
+      "score": null
+     },
+     "h": {
+      "abbr": "KC",
+      "name": "Chiefs",
+      "score": null
+     },
+     "tv": "ESPN",
+     "venue": "Arrowhead Stadium",
+     "link": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
+    },
+    {
+     "id": "401873151",
+     "date": "2026-12-27T18:00Z",
+     "week": 16,
+     "state": "pre",
+     "detail": "12/27 - 1:00 PM EST",
+     "a": {
+      "abbr": "NE",
+      "name": "Patriots",
+      "score": null
+     },
+     "h": {
+      "abbr": "NYJ",
+      "name": "Jets",
+      "score": null
+     },
+     "tv": "CBS",
+     "venue": "MetLife Stadium",
+     "link": "https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets"
+    }
+   ],
+   "results": [
+    {
+     "date": "2026-09-10T00:20Z",
+     "week": 1,
+     "opp": "SEA",
+     "home": false,
+     "us": 10,
+     "them": 13
+    },
+    {
+     "date": "2026-09-20T17:00Z",
+     "week": 2,
+     "opp": "PIT",
+     "home": true,
+     "us": 20,
+     "them": 3
+    },
+    {
+     "date": "2026-09-27T17:00Z",
+     "week": 3,
+     "opp": "JAX",
+     "home": false,
+     "us": 6,
+     "them": 35
+    },
+    {
+     "date": "2026-10-04T17:00Z",
+     "week": 4,
+     "opp": "BUF",
+     "home": false,
+     "us": 29,
+     "them": 26
+    },
+    {
+     "date": "2026-10-11T17:00Z",
+     "week": 5,
+     "opp": "LV",
+     "home": true,
+     "us": 45,
+     "them": 17
+    },
+    {
+     "date": "2026-10-18T17:00Z",
+     "week": 6,
+     "opp": "NYJ",
+     "home": true,
+     "us": 26,
+     "them": 19
+    },
+    {
+     "date": "2026-10-23T00:15Z",
+     "week": 7,
+     "opp": "CHI",
+     "home": false,
+     "us": 24,
+     "them": 30
+    },
+    {
+     "date": "2026-11-01T21:25Z",
+     "week": 8,
+     "opp": "MIA",
+     "home": false,
+     "us": 24,
+     "them": 19
+    },
+    {
+     "date": "2026-11-08T21:25Z",
+     "week": 9,
+     "opp": "GB",
+     "home": true,
+     "us": 27,
+     "them": 45
+    },
+    {
+     "date": "2026-11-15T14:30Z",
+     "week": 10,
+     "opp": "DET",
+     "home": false,
+     "us": 10,
+     "them": 35
+    },
+    {
+     "date": "2026-11-29T21:05Z",
+     "week": 12,
+     "opp": "LAC",
+     "home": false,
+     "us": 35,
+     "them": 10
+    }
+   ]
+  },
+  "bruins": {
+   "record": "16-9-1",
+   "standing": "3rd in Atlantic Division",
+   "last": {
+    "id": "401892824",
+    "date": "2026-11-29T22:00Z",
+    "week": null,
+    "state": "post",
+    "detail": "Final/OT",
+    "a": {
+     "abbr": "VAN",
+     "name": "Canucks",
+     "score": 3
+    },
+    "h": {
+     "abbr": "BOS",
+     "name": "Bruins",
+     "score": 4
+    },
+    "tv": "ESPN+",
+    "venue": "TD Garden",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892824/canucks-bruins"
+   },
+   "upcoming": [
+    {
+     "id": "401892835",
+     "date": "2026-12-02T01:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/1 - 8:00 PM EST",
+     "a": {
+      "abbr": "COL",
+      "name": "Avalanche",
+      "score": 0
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": 0
+     },
+     "tv": "TNT",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892835/avalanche-bruins"
+    },
+    {
+     "id": "401892859",
+     "date": "2026-12-05T18:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/5 - 1:00 PM EST",
+     "a": {
+      "abbr": "DET",
+      "name": "Red Wings",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892859/red-wings-bruins"
+    },
+    {
+     "id": "401892883",
+     "date": "2026-12-09T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/8 - 7:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "h": {
+      "abbr": "FLA",
+      "name": "Panthers",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "Amerant Bank Arena",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892883/bruins-panthers"
+    },
+    {
+     "id": "401892897",
+     "date": "2026-12-11T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/10 - 7:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "h": {
+      "abbr": "TB",
+      "name": "Lightning",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "Benchmark International Arena",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892897/bruins-lightning"
+    }
+   ],
+   "results": [
+    {
+     "date": "2026-09-30T00:00Z",
+     "week": null,
+     "opp": "NYR",
+     "home": true,
+     "us": 3,
+     "them": 0
+    },
+    {
+     "date": "2026-10-03T00:00Z",
+     "week": null,
+     "opp": "WPG",
+     "home": false,
+     "us": 4,
+     "them": 3,
+     "ot": "OT"
+    },
+    {
+     "date": "2026-10-04T00:00Z",
+     "week": null,
+     "opp": "MIN",
+     "home": false,
+     "us": 1,
+     "them": 4
+    },
+    {
+     "date": "2026-10-05T23:30Z",
+     "week": null,
+     "opp": "OTT",
+     "home": true,
+     "us": 1,
+     "them": 4
+    },
+    {
+     "date": "2026-10-08T23:00Z",
+     "week": null,
+     "opp": "UTA",
+     "home": true,
+     "us": 6,
+     "them": 1
+    },
+    {
+     "date": "2026-10-10T17:00Z",
+     "week": null,
+     "opp": "PHI",
+     "home": true,
+     "us": 5,
+     "them": 1
+    },
+    {
+     "date": "2026-10-14T03:15Z",
+     "week": null,
+     "opp": "SJ",
+     "home": false,
+     "us": 6,
+     "them": 3
+    },
+    {
+     "date": "2026-10-17T02:00Z",
+     "week": null,
+     "opp": "ANA",
+     "home": false,
+     "us": 4,
+     "them": 2
+    },
+    {
+     "date": "2026-10-18T01:00Z",
+     "week": null,
+     "opp": "LA",
+     "home": false,
+     "us": 4,
+     "them": 1
+    },
+    {
+     "date": "2026-10-21T00:00Z",
+     "week": null,
+     "opp": "DAL",
+     "home": false,
+     "us": 2,
+     "them": 3,
+     "ot": "OT"
+    },
+    {
+     "date": "2026-10-22T23:00Z",
+     "week": null,
+     "opp": "NSH",
+     "home": true,
+     "us": 6,
+     "them": 0
+    },
+    {
+     "date": "2026-10-24T23:00Z",
+     "week": null,
+     "opp": "SJ",
+     "home": true,
+     "us": 6,
+     "them": 4
+    },
+    {
+     "date": "2026-10-28T00:00Z",
+     "week": null,
+     "opp": "CAR",
+     "home": false,
+     "us": 1,
+     "them": 2
+    },
+    {
+     "date": "2026-10-30T00:00Z",
+     "week": null,
+     "opp": "STL",
+     "home": false,
+     "us": 1,
+     "them": 4
+    },
+    {
+     "date": "2026-10-31T17:00Z",
+     "week": null,
+     "opp": "CHI",
+     "home": true,
+     "us": 5,
+     "them": 4,
+     "ot": "OT"
+    },
+    {
+     "date": "2026-11-03T00:00Z",
+     "week": null,
+     "opp": "VGK",
+     "home": true,
+     "us": 3,
+     "them": 2,
+     "ot": "SO"
+    },
+    {
+     "date": "2026-11-06T00:00Z",
+     "week": null,
+     "opp": "PIT",
+     "home": false,
+     "us": 6,
+     "them": 2
+    },
+    {
+     "date": "2026-11-08T18:00Z",
+     "week": null,
+     "opp": "FLA",
+     "home": true,
+     "us": 4,
+     "them": 1
+    },
+    {
+     "date": "2026-11-13T00:00Z",
+     "week": null,
+     "opp": "MTL",
+     "home": true,
+     "us": 2,
+     "them": 5
+    },
+    {
+     "date": "2026-11-15T00:00Z",
+     "week": null,
+     "opp": "MIN",
+     "home": true,
+     "us": 2,
+     "them": 6
+    },
+    {
+     "date": "2026-11-18T00:00Z",
+     "week": null,
+     "opp": "LA",
+     "home": true,
+     "us": 0,
+     "them": 3
+    },
+    {
+     "date": "2026-11-19T00:30Z",
+     "week": null,
+     "opp": "DET",
+     "home": false,
+     "us": 4,
+     "them": 1
+    },
+    {
+     "date": "2026-11-22T00:00Z",
+     "week": null,
+     "opp": "WSH",
+     "home": true,
+     "us": 7,
+     "them": 5
+    },
+    {
+     "date": "2026-11-26T00:00Z",
+     "week": null,
+     "opp": "WPG",
+     "home": true,
+     "us": 2,
+     "them": 4
+    },
+    {
+     "date": "2026-11-27T18:00Z",
+     "week": null,
+     "opp": "TOR",
+     "home": true,
+     "us": 1,
+     "them": 3
+    },
+    {
+     "date": "2026-11-29T22:00Z",
+     "week": null,
+     "opp": "VAN",
+     "home": true,
+     "us": 4,
+     "them": 3,
+     "ot": "OT"
+    }
+   ]
+  },
+  "redsox": {
+   "record": "87-75",
+   "standing": "3rd in AL East",
+   "last": null,
+   "upcoming": [
+    {
+     "id": "401893770",
+     "date": "2027-03-25T00:10Z",
+     "week": 12,
+     "state": "pre",
+     "detail": "3/24 - 8:10 PM EDT",
+     "a": {
+      "abbr": "BOS",
+      "name": "Red Sox",
+      "score": null
+     },
+     "h": {
+      "abbr": "SEA",
+      "name": "Mariners",
+      "score": null
+     },
+     "tv": "MLB.TV",
+     "venue": "T-Mobile Park",
+     "link": "https://www.espn.com/mlb/game/_/gameId/401893770/red-sox-mariners"
+    },
+    {
+     "id": "401893783",
+     "date": "2027-03-27T01:40Z",
+     "week": 13,
+     "state": "pre",
+     "detail": "3/26 - 9:40 PM EDT",
+     "a": {
+      "abbr": "BOS",
+      "name": "Red Sox",
+      "score": null
+     },
+     "h": {
+      "abbr": "SEA",
+      "name": "Mariners",
+      "score": null
+     },
+     "tv": "MLB.TV",
+     "venue": "T-Mobile Park",
+     "link": "https://www.espn.com/mlb/game/_/gameId/401893783/red-sox-mariners"
+    },
+    {
+     "id": "401893790",
+     "date": "2027-03-28T01:40Z",
+     "week": 13,
+     "state": "pre",
+     "detail": "3/27 - 9:40 PM EDT",
+     "a": {
+      "abbr": "BOS",
+      "name": "Red Sox",
+      "score": null
+     },
+     "h": {
+      "abbr": "SEA",
+      "name": "Mariners",
+      "score": null
+     },
+     "tv": "MLB.TV",
+     "venue": "T-Mobile Park",
+     "link": "https://www.espn.com/mlb/game/_/gameId/401893790/red-sox-mariners"
+    },
+    {
+     "id": "401893803",
+     "date": "2027-03-28T20:10Z",
+     "week": 13,
+     "state": "pre",
+     "detail": "3/28 - 4:10 PM EDT",
+     "a": {
+      "abbr": "BOS",
+      "name": "Red Sox",
+      "score": null
+     },
+     "h": {
+      "abbr": "SEA",
+      "name": "Mariners",
+      "score": null
+     },
+     "tv": "MLB.TV",
+     "venue": "T-Mobile Park",
+     "link": "https://www.espn.com/mlb/game/_/gameId/401893803/red-sox-mariners"
+    }
+   ],
+   "results": []
+  }
+ }
+}
