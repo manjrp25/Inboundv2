@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:10:45.993Z",
+ "updated": "2026-12-02T14:38:57.173Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -280,6 +280,13 @@
    ],
    "news": [
     {
+     "id": "50655852",
+     "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
+     "published": "2026-12-02T13:52:23Z",
+     "byline": "NBA Insiders",
+     "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
+    },
+    {
      "id": "50650152",
      "headline": "Boston Celtics vs. Dallas Mavericks: Game Highlights",
      "published": "2026-12-01T03:38:58Z",
@@ -320,13 +327,6 @@
      "published": "2026-11-25T17:23:35Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving"
-    },
-    {
-     "id": "50589424",
-     "headline": "Celtics snap losing streak with win at the Wizards",
-     "published": "2026-11-25T03:48:41Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50589424/celtics-snap-losing-streak-win-wizards"
     }
    ]
   },
@@ -363,12 +363,12 @@
      "a": {
       "abbr": "BUF",
       "name": "Bills",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "NE",
       "name": "Patriots",
-      "score": null
+      "score": 0
      },
      "tv": "CBS",
      "venue": "Gillette Stadium",
@@ -527,16 +527,30 @@
    ],
    "news": [
     {
+     "id": "50654288",
+     "headline": "NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+     "published": "2026-12-02T11:48:13Z",
+     "byline": "Jeremy Fowler and Dan Graziano",
+     "url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026"
+    },
+    {
+     "id": "49545945",
+     "headline": "How active NFL players continue to redefine all-time sack list",
+     "published": "2026-12-01T21:11:45Z",
+     "byline": "Sarah Barshop",
+     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
+    },
+    {
      "id": "50645384",
      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
-     "published": "2026-12-01T17:09:58Z",
+     "published": "2026-12-01T23:11:34Z",
      "byline": "NFL Nation",
      "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
     },
     {
      "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick, more",
-     "published": "2026-12-01T11:47:17Z",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+     "published": "2026-12-01T19:23:17Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
@@ -555,13 +569,6 @@
      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
     },
     {
-     "id": "49545945",
-     "headline": "How active NFL players continue to redefine all-time sack list",
-     "published": "2026-11-30T16:49:34Z",
-     "byline": "Sarah Barshop",
-     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
-    },
-    {
      "id": "50641890",
      "headline": "Three top storylines from Patriots' win over Chargers",
      "published": "2026-11-30T05:24:40Z",
@@ -574,60 +581,33 @@
      "published": "2026-11-30T05:02:24Z",
      "byline": "NFL Nation",
      "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026"
-    },
-    {
-     "id": "50641553",
-     "headline": "Rhamondre Stevenson (4 TDs) helps Patriots end skid, take down Chargers",
-     "published": "2026-11-30T05:23:39Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid"
     }
    ]
   },
   "bruins": {
-   "record": "16-9-1",
-   "standing": "3rd in Atlantic Division",
+   "record": "16-10-1",
+   "standing": "4th in Atlantic Division",
    "last": {
-    "id": "401892824",
-    "date": "2026-11-29T22:00Z",
+    "id": "401892835",
+    "date": "2026-12-02T01:00Z",
     "week": null,
     "state": "post",
-    "detail": "Final/OT",
+    "detail": "Final",
     "a": {
-     "abbr": "VAN",
-     "name": "Canucks",
-     "score": 3
+     "abbr": "COL",
+     "name": "Avalanche",
+     "score": 6
     },
     "h": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 4
+     "score": 3
     },
-    "tv": "ESPN+",
+    "tv": "TNT",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892824/canucks-bruins"
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892835/avalanche-bruins"
    },
    "upcoming": [
-    {
-     "id": "401892835",
-     "date": "2026-12-02T01:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/1 - 8:00 PM EST",
-     "a": {
-      "abbr": "COL",
-      "name": "Avalanche",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 0
-     },
-     "tv": "TNT",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892835/avalanche-bruins"
-    },
     {
      "id": "401892859",
      "date": "2026-12-05T18:00Z",
@@ -687,6 +667,26 @@
      "tv": "ESPN+",
      "venue": "Benchmark International Arena",
      "link": "https://www.espn.com/nhl/game/_/gameId/401892897/bruins-lightning"
+    },
+    {
+     "id": "401892909",
+     "date": "2026-12-12T18:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/12 - 1:00 PM EST",
+     "a": {
+      "abbr": "NJ",
+      "name": "Devils",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "MSGSN",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892909/devils-bruins"
     }
    ],
    "results": [
@@ -902,9 +902,45 @@
      "us": 4,
      "them": 3,
      "ot": "OT"
+    },
+    {
+     "date": "2026-12-02T01:00Z",
+     "week": null,
+     "opp": "COL",
+     "home": true,
+     "us": 3,
+     "them": 6
     }
    ],
    "news": [
+    {
+     "id": "50655653",
+     "headline": "NHL Tonight: Keys to Lightning-Canadiens, Penguins-Blues, Jets-Mammoth",
+     "published": "2026-12-02T10:50:24Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50655653/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+     "id": "50660061",
+     "headline": "Colorado Avalanche vs. Boston Bruins: Game Highlights",
+     "published": "2026-12-02T03:52:51Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50660061/game-highlights"
+    },
+    {
+     "id": "50659864",
+     "headline": "Patrice Bergeron's No. 37 lifted to rafters as Bruins greats join pregame tribute",
+     "published": "2026-12-02T04:11:18Z",
+     "byline": "",
+     "url": "https://www.espn.com/nhl/story/_/id/50659864/patrice-bergeron-no-37-lifted-rafters-bruins-greats-join-pregame-tribute"
+    },
+    {
+     "id": "50656535",
+     "headline": "Bruins' Lindholm has surgery, to be reevaluated in 4 months",
+     "published": "2026-12-01T20:55:45Z",
+     "byline": "Kristen Shilton",
+     "url": "https://www.espn.com/nhl/story/_/id/50656535/bruins-elias-lindholm-wrist-surgery-reevaluated-4-months"
+    },
     {
      "id": "50644682",
      "headline": "NHL Tonight: Devils-Sharks, Bruins-Avs get us roaring into December",
@@ -932,34 +968,6 @@
      "published": "2026-11-29T11:19:44Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50627324/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50613086",
-     "headline": "NHL Tonight: What to watch in each of Saturday's 13 games",
-     "published": "2026-11-28T15:54:48Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50613086/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50613969",
-     "headline": "Toronto Maple Leafs vs. Boston Bruins: Game Highlights",
-     "published": "2026-11-27T20:54:06Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50613969/game-highlights"
-    },
-    {
-     "id": "50595365",
-     "headline": "NHL Tonight: Your guide to the all-day, 15-game hockey bonanza on Black Friday",
-     "published": "2026-11-27T12:19:31Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50595365/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50601479",
-     "headline": "Bruins' Tanner Jeannot, Jets' Tyrel Bauer square off in lengthy fight",
-     "published": "2026-11-26T16:12:54Z",
-     "byline": "",
-     "url": "https://www.espn.com/nhl/story/_/id/50601479/bruins-tanner-jeannot-jets-tyrel-bauer-lengthy-fight"
     }
    ]
   },
@@ -1054,14 +1062,28 @@
     {
      "id": "50473334",
      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-     "published": "2026-12-01T04:55:28Z",
+     "published": "2026-12-02T04:20:59Z",
      "byline": "David Schoenfield and Bradford Doolittle",
      "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
     },
     {
+     "id": "50658708",
+     "headline": "Red Sox, looking to boost bullpen, sign Aaron Civale to 1-year deal",
+     "published": "2026-12-02T02:02:28Z",
+     "byline": "",
+     "url": "https://www.espn.com/mlb/story/_/id/50658708/boston-red-sox-sign-aaron-civale-1-year-deal"
+    },
+    {
+     "id": "50658424",
+     "headline": "Red Sox trade Jarren Duran to Padres for trio of prospects",
+     "published": "2026-12-02T05:08:23Z",
+     "byline": "",
+     "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
+    },
+    {
      "id": "50328768",
      "headline": "MLB free agency tracker: 2026-27 offseason trades, moves",
-     "published": "2026-11-30T23:15:29Z",
+     "published": "2026-12-02T00:58:47Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
     },
@@ -1092,20 +1114,6 @@
      "published": "2026-11-19T03:18:04Z",
      "byline": "Jeff Passan",
      "url": "https://www.espn.com/mlb/story/_/id/50512111/passan-offseason-preview-2026-27-free-agent-updates"
-    },
-    {
-     "id": "50516766",
-     "headline": "Jake Bauers says city of Boston figured into decision to sign with Red Sox",
-     "published": "2026-11-18T03:12:46Z",
-     "byline": "",
-     "url": "https://www.espn.com/mlb/story/_/id/50516766/red-sox-introduce-free-agent-signing-jake-bauers"
-    },
-    {
-     "id": "50454235",
-     "headline": "Every MLB team's chance of signing Skubal -- and their backup plans",
-     "published": "2026-11-16T15:34:05Z",
-     "byline": "David Schoenfield",
-     "url": "https://www.espn.com/mlb/story/_/id/50454235/tarik-skubal-all-30-teams-backup-plans"
     }
    ]
   }
