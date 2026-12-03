@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-02T14:38:57.173Z",
+ "updated": "2026-12-03T16:55:02.172Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "13-8",
+   "record": "14-8",
    "standing": "2nd in Atlantic Division",
    "last": {
-    "id": "401910065",
-    "date": "2026-12-01T01:00Z",
+    "id": "401910078",
+    "date": "2026-12-03T00:30Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BOS",
-     "name": "Celtics",
-     "score": 125
+     "abbr": "CHA",
+     "name": "Hornets",
+     "score": 99
     },
     "h": {
-     "abbr": "DAL",
-     "name": "Mavericks",
-     "score": 101
+     "abbr": "BOS",
+     "name": "Celtics",
+     "score": 105
     },
-    "tv": "KFAA-TV",
-    "venue": "American Airlines Center",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910065/celtics-mavericks"
+    "tv": "",
+    "venue": "TD Garden",
+    "link": "https://www.espn.com/nba/game/_/gameId/401910078/hornets-celtics"
    },
    "upcoming": [
-    {
-     "id": "401910078",
-     "date": "2026-12-03T00:30Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/2 - 7:30 PM EST",
-     "a": {
-      "abbr": "CHA",
-      "name": "Hornets",
-      "score": null
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": null
-     },
-     "tv": "",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910078/hornets-celtics"
-    },
     {
      "id": "401909452",
      "date": "2026-12-06T00:30Z",
@@ -105,6 +85,26 @@
      "tv": "MNMT",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
+    },
+    {
+     "id": "401910117",
+     "date": "2026-12-17T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/16 - 7:00 PM EST",
+     "a": {
+      "abbr": "WSH",
+      "name": "Wizards",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "ESPN",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
     }
    ],
    "results": [
@@ -276,13 +276,35 @@
      "home": false,
      "us": 125,
      "them": 101
+    },
+    {
+     "date": "2026-12-03T00:30Z",
+     "week": null,
+     "opp": "CHA",
+     "home": true,
+     "us": 105,
+     "them": 99
     }
    ],
    "news": [
     {
+     "id": "50596923",
+     "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
+     "published": "2026-12-03T15:52:23Z",
+     "byline": "Jeremy Woo",
+     "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
+    },
+    {
+     "id": "50671470",
+     "headline": "Charlotte Hornets vs. Boston Celtics: Game Highlights",
+     "published": "2026-12-03T03:41:24Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50671470/game-highlights"
+    },
+    {
      "id": "50655852",
      "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-     "published": "2026-12-02T13:52:23Z",
+     "published": "2026-12-02T18:17:58Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
     },
@@ -320,13 +342,6 @@
      "published": "2026-11-28T03:41:34Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50618157/game-highlights"
-    },
-    {
-     "id": "50583781",
-     "headline": "NBA Power Rankings: Whom is each team most thankful for this year?",
-     "published": "2026-11-25T17:23:35Z",
-     "byline": "NBA Insiders",
-     "url": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving"
     }
    ]
   },
@@ -527,9 +542,37 @@
    ],
    "news": [
     {
+     "id": "50645025",
+     "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+     "published": "2026-12-03T16:00:17Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+    },
+    {
+     "id": "50664398",
+     "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
+     "published": "2026-12-03T11:20:03Z",
+     "byline": "Bill Barnwell",
+     "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12"
+    },
+    {
+     "id": "50668769",
+     "headline": "TreVeyon Henderson returns to the Patriots' facility",
+     "published": "2026-12-02T23:44:22Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50668769/treveyon-henderson-returns-patriots-facility"
+    },
+    {
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+     "published": "2026-12-02T18:41:54Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+    },
+    {
      "id": "50654288",
      "headline": "NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-     "published": "2026-12-02T11:48:13Z",
+     "published": "2026-12-02T21:20:03Z",
      "byline": "Jeremy Fowler and Dan Graziano",
      "url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026"
     },
@@ -553,34 +596,6 @@
      "published": "2026-12-01T19:23:17Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-     "id": "50588078",
-     "headline": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
-     "published": "2026-12-01T00:56:04Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals"
-    },
-    {
-     "id": "50645025",
-     "headline": "NFL Week 13 odds for every game: Nine road teams favored",
-     "published": "2026-11-30T16:25:11Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "50641890",
-     "headline": "Three top storylines from Patriots' win over Chargers",
-     "published": "2026-11-30T05:24:40Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50641890/three-top-storylines-patriots-win-chargers"
-    },
-    {
-     "id": "50634590",
-     "headline": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games",
-     "published": "2026-11-30T05:02:24Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026"
     }
    ]
   },
@@ -914,9 +929,16 @@
    ],
    "news": [
     {
+     "id": "50664992",
+     "headline": "NHL Tonight: What to watch in Stars-Kraken, 11 other games on Thursday",
+     "published": "2026-12-03T10:36:01Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50664992/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50655653",
      "headline": "NHL Tonight: Keys to Lightning-Canadiens, Penguins-Blues, Jets-Mammoth",
-     "published": "2026-12-02T10:50:24Z",
+     "published": "2026-12-02T16:44:17Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50655653/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     },
@@ -961,13 +983,6 @@
      "published": "2026-11-30T01:16:14Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50640211/game-highlights"
-    },
-    {
-     "id": "50627324",
-     "headline": "NHL Tonight: What to watch in Wild-Blackhawks, Canucks-Bruins",
-     "published": "2026-11-29T11:19:44Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50627324/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
@@ -1060,11 +1075,25 @@
    "results": [],
    "news": [
     {
+     "id": "50666972",
+     "headline": "Veterans of '94 MLB strike impart wisdom to current players",
+     "published": "2026-12-02T21:00:48Z",
+     "byline": "Alden Gonzalez",
+     "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players"
+    },
+    {
      "id": "50473334",
      "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-     "published": "2026-12-02T04:20:59Z",
+     "published": "2026-12-02T18:57:36Z",
      "byline": "David Schoenfield and Bradford Doolittle",
      "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
+    },
+    {
+     "id": "50644599",
+     "headline": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
+     "published": "2026-12-02T16:15:41Z",
+     "byline": "Kiley McDaniel",
+     "url": "https://www.espn.com/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents"
     },
     {
      "id": "50658708",
@@ -1083,16 +1112,9 @@
     {
      "id": "50328768",
      "headline": "MLB free agency tracker: 2026-27 offseason trades, moves",
-     "published": "2026-12-02T00:58:47Z",
+     "published": "2026-12-02T15:39:04Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
-    },
-    {
-     "id": "50644599",
-     "headline": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
-     "published": "2026-11-30T21:56:04Z",
-     "byline": "Kiley McDaniel",
-     "url": "https://www.espn.com/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents"
     },
     {
      "id": "50541491",
@@ -1107,13 +1129,6 @@
      "published": "2026-11-18T22:31:31Z",
      "byline": "",
      "url": "https://www.espn.com/mlb/story/_/id/50523687/red-sox-acquire-catcher-nick-fortes-trade-rays"
-    },
-    {
-     "id": "50512111",
-     "headline": "Passan: 2026-27 MLB offseason preview, free agent updates",
-     "published": "2026-11-19T03:18:04Z",
-     "byline": "Jeff Passan",
-     "url": "https://www.espn.com/mlb/story/_/id/50512111/passan-offseason-preview-2026-27-free-agent-updates"
     }
    ]
   }
