@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:59:59.586Z",
+ "updated": "2026-12-05T00:51:27.050Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -535,6 +535,27 @@
    ],
    "news": [
     {
+     "id": "50686538",
+     "headline": "Patriots' options on defense after Christian Barmore ruled out",
+     "published": "2026-12-04T20:55:39Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50686538/patriots-options-defense-christian-barmore-ruled-out"
+    },
+    {
+     "id": "50656912",
+     "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+     "published": "2026-12-04T19:43:09Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+     "id": "50119009",
+     "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+     "published": "2026-12-04T19:30:35Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
+    },
+    {
      "id": "50645025",
      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
      "published": "2026-12-04T16:12:21Z",
@@ -568,27 +589,6 @@
      "published": "2026-12-04T04:48:01Z",
      "byline": "Alex Kennedy and Keith Jenkins",
      "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
-    },
-    {
-     "id": "50656912",
-     "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-     "published": "2026-12-04T04:41:29Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
-    },
-    {
-     "id": "50679596",
-     "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
-     "published": "2026-12-04T02:09:00Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-03T22:20:44Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
     }
    ]
   },
