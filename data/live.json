@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:51:12.983Z",
+ "updated": "2026-12-05T17:49:43.166Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -35,12 +35,12 @@
      "a": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "DET",
       "name": "Pistons",
-      "score": null
+      "score": 0
      },
      "tv": "Prime Video",
      "venue": "Little Caesars Arena",
@@ -625,12 +625,12 @@
      "a": {
       "abbr": "DET",
       "name": "Red Wings",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN+",
      "venue": "TD Garden",
@@ -922,6 +922,13 @@
    ],
    "news": [
     {
+     "id": "50686185",
+     "headline": "NHL Tonight: Atlantic Division showdowns highlight 12-game Saturday schedule",
+     "published": "2026-12-05T12:08:05Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50686185/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50677286",
      "headline": "NHL Power Rankings: A new poll, plus the top betting trend for all 32 teams",
      "published": "2026-12-04T11:03:09Z",
@@ -969,13 +976,6 @@
      "published": "2026-12-01T20:55:45Z",
      "byline": "Kristen Shilton",
      "url": "https://www.espn.com/nhl/story/_/id/50656535/bruins-elias-lindholm-wrist-surgery-reevaluated-4-months"
-    },
-    {
-     "id": "50644682",
-     "headline": "NHL Tonight: Devils-Sharks, Bruins-Avs get us roaring into December",
-     "published": "2026-12-01T14:57:34Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50644682/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
