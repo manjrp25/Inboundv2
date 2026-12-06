@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-05T23:53:45.773Z",
+ "updated": "2026-12-06T06:22:17.332Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "14-8",
+   "record": "15-8",
    "standing": "2nd in Atlantic Division",
    "last": {
-    "id": "401910078",
-    "date": "2026-12-03T00:30Z",
+    "id": "401909452",
+    "date": "2026-12-06T00:30Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "CHA",
-     "name": "Hornets",
-     "score": 99
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 105
+     "score": 117
     },
-    "tv": "",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910078/hornets-celtics"
+    "h": {
+     "abbr": "DET",
+     "name": "Pistons",
+     "score": 103
+    },
+    "tv": "Prime Video",
+    "venue": "Little Caesars Arena",
+    "link": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons"
    },
    "upcoming": [
     {
-     "id": "401909452",
-     "date": "2026-12-06T00:30Z",
+     "id": "401937079",
+     "date": "2026-12-09T00:00Z",
      "week": null,
      "state": "pre",
-     "detail": "12/5 - 7:30 PM EST",
+     "detail": "12/8 - 7:00 PM EST",
      "a": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": 0
+      "score": null
      },
      "h": {
-      "abbr": "DET",
-      "name": "Pistons",
-      "score": 0
+      "abbr": "ATL",
+      "name": "Hawks",
+      "score": null
      },
      "tv": "Prime Video",
-     "venue": "Little Caesars Arena",
-     "link": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons"
+     "venue": "State Farm Arena",
+     "link": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
     },
     {
      "id": "401910098",
@@ -284,15 +284,37 @@
      "home": true,
      "us": 105,
      "them": 99
+    },
+    {
+     "date": "2026-12-06T00:30Z",
+     "week": null,
+     "opp": "DET",
+     "home": false,
+     "us": 117,
+     "them": 103
     }
    ],
    "news": [
     {
      "id": "49577473",
-     "headline": "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
-     "published": "2026-12-05T07:12:17Z",
+     "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
+     "published": "2026-12-06T06:03:38Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+    },
+    {
+     "id": "50699248",
+     "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
+     "published": "2026-12-06T05:47:07Z",
+     "byline": "Vincent Goodwill",
+     "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
+    },
+    {
+     "id": "50699240",
+     "headline": "Boston Celtics vs. Detroit Pistons: Game Highlights",
+     "published": "2026-12-06T03:28:39Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50699240/game-highlights"
     },
     {
      "id": "50596923",
@@ -328,13 +350,6 @@
      "published": "2026-11-30T11:55:45Z",
      "byline": "Zach Kram",
      "url": "https://www.espn.com/nba/story/_/id/50598400/nba-biggest-surprises-trends-2026-27-season"
-    },
-    {
-     "id": "50639403",
-     "headline": "Boston Celtics vs. San Antonio Spurs: Game Highlights",
-     "published": "2026-11-30T02:01:11Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50639403/game-highlights"
     }
    ]
   },
@@ -537,7 +552,7 @@
     {
      "id": "50656912",
      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-     "published": "2026-12-05T20:17:43Z",
+     "published": "2026-12-06T02:28:13Z",
      "byline": "Anthony Gharib",
      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
     },
