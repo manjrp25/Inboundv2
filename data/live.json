@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:22:17.332Z",
+ "updated": "2026-12-06T15:54:08.421Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -298,7 +298,7 @@
     {
      "id": "49577473",
      "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
-     "published": "2026-12-06T06:03:38Z",
+     "published": "2026-12-06T07:51:33Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
     },
@@ -550,6 +550,20 @@
    ],
    "news": [
     {
+     "id": "50702100",
+     "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+     "published": "2026-12-06T15:04:47Z",
+     "byline": "NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
+    },
+    {
+     "id": "50687893",
+     "headline": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
+     "published": "2026-12-06T11:00:01Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging"
+    },
+    {
      "id": "50656912",
      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
      "published": "2026-12-06T02:28:13Z",
@@ -590,20 +604,6 @@
      "published": "2026-12-04T15:45:25Z",
      "byline": "Dan Graziano",
      "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year"
-    },
-    {
-     "id": "50664784",
-     "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-     "published": "2026-12-05T06:05:36Z",
-     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
-     "published": "2026-12-04T11:00:02Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
    ]
   },
@@ -945,6 +945,13 @@
    ],
    "news": [
     {
+     "id": "50692561",
+     "headline": "NHL Tonight: Senators-Canadiens, Jets-Ducks top Sunday's schedule",
+     "published": "2026-12-06T11:44:31Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50692561/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50695121",
      "headline": "Detroit Red Wings vs. Boston Bruins: Game Highlights",
      "published": "2026-12-05T20:59:45Z",
@@ -992,13 +999,6 @@
      "published": "2026-12-02T03:52:51Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50660061/game-highlights"
-    },
-    {
-     "id": "50659864",
-     "headline": "Patrice Bergeron's No. 37 lifted to rafters as Bruins greats join pregame tribute",
-     "published": "2026-12-02T04:11:18Z",
-     "byline": "",
-     "url": "https://www.espn.com/nhl/story/_/id/50659864/patrice-bergeron-no-37-lifted-rafters-bruins-greats-join-pregame-tribute"
     }
    ]
   },
