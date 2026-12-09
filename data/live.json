@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-09T01:27:55.117Z",
+ "updated": "2026-12-09T13:32:16.770Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "15-8",
+   "record": "16-8",
    "standing": "2nd in Atlantic Division",
    "last": {
-    "id": "401909452",
-    "date": "2026-12-06T00:30Z",
+    "id": "401937079",
+    "date": "2026-12-09T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 117
+     "score": 111
     },
     "h": {
-     "abbr": "DET",
-     "name": "Pistons",
-     "score": 103
+     "abbr": "ATL",
+     "name": "Hawks",
+     "score": 97
     },
     "tv": "Prime Video",
-    "venue": "Little Caesars Arena",
-    "link": "https://www.espn.com/nba/game/_/gameId/401909452/celtics-pistons"
+    "venue": "State Farm Arena",
+    "link": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
    },
    "upcoming": [
     {
-     "id": "401937079",
-     "date": "2026-12-09T00:00Z",
+     "id": "401909456",
+     "date": "2026-12-12T01:00Z",
      "week": null,
-     "state": "in",
-     "detail": "Halftime",
+     "state": "pre",
+     "detail": "12/11 - 8:00 PM EST",
      "a": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 62
+      "abbr": "SA",
+      "name": "Spurs",
+      "score": null
      },
      "h": {
-      "abbr": "ATL",
-      "name": "Hawks",
-      "score": 45
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
      },
      "tv": "Prime Video",
-     "venue": "State Farm Arena",
-     "link": ""
+     "venue": "Hinkle Fieldhouse",
+     "link": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
     },
     {
      "id": "401910098",
@@ -292,22 +292,51 @@
      "home": false,
      "us": 117,
      "them": 103
+    },
+    {
+     "date": "2026-12-09T00:00Z",
+     "week": null,
+     "opp": "ATL",
+     "home": false,
+     "us": 111,
+     "them": 97
     }
    ],
    "news": [
     {
+     "id": "50725768",
+     "headline": "NBA Power Rankings: Where all 30 teams rank this week",
+     "published": "2026-12-09T12:07:27Z",
+     "byline": "NBA Insiders",
+     "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons"
+    },
+    {
+     "id": "49577473",
+     "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+     "published": "2026-12-09T07:12:17Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-semifinal-highlights-updates"
+    },
+    {
      "id": "50717440",
-     "headline": "NBA Cup semifinals live: Celtics-Hawks and Spurs-Grizzlies updates, highlights",
-     "published": "2026-12-09T01:20:43Z",
+     "headline": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
+     "published": "2026-12-09T05:49:30Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
     },
     {
-     "id": "49577473",
-     "headline": "2026 NBA Cup: Schedule, scores, quarterfinal takeaways and updates",
-     "published": "2026-12-06T07:51:33Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates"
+     "id": "50727809",
+     "headline": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
+     "published": "2026-12-09T06:31:55Z",
+     "byline": "David Dennis Jr.",
+     "url": "https://www.espn.com/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final"
+    },
+    {
+     "id": "50727608",
+     "headline": "Boston Celtics vs. Atlanta Hawks: Game Highlights",
+     "published": "2026-12-09T02:48:13Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50727608/game-highlights"
     },
     {
      "id": "50699248",
@@ -329,27 +358,6 @@
      "published": "2026-12-03T21:08:00Z",
      "byline": "Jeremy Woo",
      "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
-    },
-    {
-     "id": "50671470",
-     "headline": "Charlotte Hornets vs. Boston Celtics: Game Highlights",
-     "published": "2026-12-03T03:41:24Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50671470/game-highlights"
-    },
-    {
-     "id": "50655852",
-     "headline": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-     "published": "2026-12-02T18:17:58Z",
-     "byline": "NBA Insiders",
-     "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers"
-    },
-    {
-     "id": "50650152",
-     "headline": "Boston Celtics vs. Dallas Mavericks: Game Highlights",
-     "published": "2026-12-01T03:38:58Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50650152/game-highlights"
     }
    ]
   },
@@ -386,12 +394,12 @@
      "a": {
       "abbr": "MIN",
       "name": "Vikings",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "NE",
       "name": "Patriots",
-      "score": null
+      "score": 0
      },
      "tv": "Prime Video",
      "venue": "Gillette Stadium",
@@ -558,6 +566,13 @@
    ],
    "news": [
     {
+     "id": "50722406",
+     "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+     "published": "2026-12-09T11:33:31Z",
+     "byline": "Jeremy Fowler and Dan Graziano",
+     "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026"
+    },
+    {
      "id": "50664996",
      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
      "published": "2026-12-08T22:33:38Z",
@@ -605,60 +620,33 @@
      "published": "2026-12-07T17:26:15Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50714923/tommy-devito-impact-patriots-win-bills"
-    },
-    {
-     "id": "49545945",
-     "headline": "How active NFL players continue to redefine all-time sack list",
-     "published": "2026-12-07T16:53:39Z",
-     "byline": "Sarah Barshop",
-     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     }
    ]
   },
   "bruins": {
-   "record": "17-10-1",
+   "record": "17-11-1",
    "standing": "4th in Atlantic Division",
    "last": {
-    "id": "401892859",
-    "date": "2026-12-05T18:00Z",
+    "id": "401892883",
+    "date": "2026-12-09T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "DET",
-     "name": "Red Wings",
+     "abbr": "BOS",
+     "name": "Bruins",
      "score": 3
     },
     "h": {
-     "abbr": "BOS",
-     "name": "Bruins",
-     "score": 6
+     "abbr": "FLA",
+     "name": "Panthers",
+     "score": 7
     },
     "tv": "ESPN+",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892859/red-wings-bruins"
+    "venue": "Amerant Bank Arena",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892883/bruins-panthers"
    },
    "upcoming": [
-    {
-     "id": "401892883",
-     "date": "2026-12-09T00:00Z",
-     "week": null,
-     "state": "in",
-     "detail": "10:59 - 2nd",
-     "a": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 3
-     },
-     "h": {
-      "abbr": "FLA",
-      "name": "Panthers",
-      "score": 3
-     },
-     "tv": "ESPN+",
-     "venue": "Amerant Bank Arena",
-     "link": ""
-    },
     {
      "id": "401892897",
      "date": "2026-12-11T00:00Z",
@@ -718,6 +706,26 @@
      "tv": "CARNHL",
      "venue": "Lenovo Center",
      "link": "https://www.espn.com/nhl/game/_/gameId/401892922/bruins-hurricanes"
+    },
+    {
+     "id": "401892931",
+     "date": "2026-12-16T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/15 - 7:00 PM EST",
+     "a": {
+      "abbr": "FLA",
+      "name": "Panthers",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "TNT",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892931/panthers-bruins"
     }
    ],
    "results": [
@@ -949,9 +957,31 @@
      "home": true,
      "us": 6,
      "them": 3
+    },
+    {
+     "date": "2026-12-09T00:00Z",
+     "week": null,
+     "opp": "FLA",
+     "home": false,
+     "us": 3,
+     "them": 7
     }
    ],
    "news": [
+    {
+     "id": "50723407",
+     "headline": "NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings",
+     "published": "2026-12-09T11:07:14Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50723407/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
+     "id": "50727808",
+     "headline": "Boston Bruins vs. Florida Panthers: Game Highlights",
+     "published": "2026-12-09T02:58:14Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50727808/game-highlights"
+    },
     {
      "id": "50716840",
      "headline": "NHL trade tiers: Could we see another superstar on the move?",
@@ -993,20 +1023,6 @@
      "published": "2026-12-05T12:08:05Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50686185/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50677286",
-     "headline": "NHL Power Rankings: A new poll, plus the top betting trend for all 32 teams",
-     "published": "2026-12-04T11:03:09Z",
-     "byline": "Sean Allen and Victoria Matiash",
-     "url": "https://www.espn.com/nhl/story/_/id/50677286/nhl-2026-27-power-rankings-top-teams-betting-odds-trends"
-    },
-    {
-     "id": "50676163",
-     "headline": "NHL Tonight: Keys to all four games on Friday night",
-     "published": "2026-12-04T13:40:41Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50676163/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
