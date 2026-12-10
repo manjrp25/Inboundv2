@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:32:16.770Z",
+ "updated": "2026-12-10T04:39:16.813Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -304,6 +304,13 @@
    ],
    "news": [
     {
+     "id": "44679680",
+     "headline": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
+     "published": "2026-12-09T18:25:07Z",
+     "byline": "Doug Greenberg",
+     "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+    },
+    {
      "id": "50725768",
      "headline": "NBA Power Rankings: Where all 30 teams rank this week",
      "published": "2026-12-09T12:07:27Z",
@@ -320,7 +327,7 @@
     {
      "id": "50717440",
      "headline": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
-     "published": "2026-12-09T05:49:30Z",
+     "published": "2026-12-09T13:10:36Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
     },
@@ -351,13 +358,6 @@
      "published": "2026-12-06T03:28:39Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50699240/game-highlights"
-    },
-    {
-     "id": "50596923",
-     "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
-     "published": "2026-12-03T21:08:00Z",
-     "byline": "Jeremy Woo",
-     "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks"
     }
    ]
   },
@@ -566,9 +566,16 @@
    ],
    "news": [
     {
+     "id": "50735367",
+     "headline": "Everyone except Drake Maye available vs. Vikings",
+     "published": "2026-12-09T22:18:54Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50735367/everyone-drake-maye-available-vs-vikings"
+    },
+    {
      "id": "50722406",
      "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-     "published": "2026-12-09T11:33:31Z",
+     "published": "2026-12-09T15:53:55Z",
      "byline": "Jeremy Fowler and Dan Graziano",
      "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026"
     },
@@ -613,13 +620,6 @@
      "published": "2026-12-08T00:05:15Z",
      "byline": "Cameron Wolfe",
      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-    },
-    {
-     "id": "50714923",
-     "headline": "Tommy DeVito's impact in the Patriots' win over the Bills",
-     "published": "2026-12-07T17:26:15Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50714923/tommy-devito-impact-patriots-win-bills"
     }
    ]
   },
@@ -969,6 +969,13 @@
    ],
    "news": [
     {
+     "id": "50735491",
+     "headline": "Bruins' David Pastrnak back on IR two games after return",
+     "published": "2026-12-09T22:42:56Z",
+     "byline": "",
+     "url": "https://www.espn.com/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return"
+    },
+    {
      "id": "50723407",
      "headline": "NHL Tonight: Keys to Wings-Devils, Leafs-Stars, Sharks-Kings",
      "published": "2026-12-09T11:07:14Z",
@@ -1016,13 +1023,6 @@
      "published": "2026-12-05T20:59:45Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50695121/game-highlights"
-    },
-    {
-     "id": "50686185",
-     "headline": "NHL Tonight: Atlantic Division showdowns highlight 12-game Saturday schedule",
-     "published": "2026-12-05T12:08:05Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50686185/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
