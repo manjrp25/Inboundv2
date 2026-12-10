@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:39:16.813Z",
+ "updated": "2026-12-10T20:17:42.927Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -304,6 +304,13 @@
    ],
    "news": [
     {
+     "id": "49577473",
+     "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+     "published": "2026-12-10T18:46:20Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates"
+    },
+    {
      "id": "44679680",
      "headline": "Updated NBA championship and MVP odds: Spurs, Wemby in front with Celtics next",
      "published": "2026-12-09T18:25:07Z",
@@ -316,13 +323,6 @@
      "published": "2026-12-09T12:07:27Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons"
-    },
-    {
-     "id": "49577473",
-     "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
-     "published": "2026-12-09T07:12:17Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-semifinal-highlights-updates"
     },
     {
      "id": "50717440",
@@ -566,6 +566,48 @@
    ],
    "news": [
     {
+     "id": "50718091",
+     "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+     "published": "2026-12-10T20:10:23Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
+    },
+    {
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+     "published": "2026-12-10T14:17:03Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+    },
+    {
+     "id": "50741522",
+     "headline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
+     "published": "2026-12-10T14:22:52Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito"
+    },
+    {
+     "id": "50444042",
+     "headline": "How to bet Vikings-Patriots: Tips, analysis and our top prop plays",
+     "published": "2026-12-10T14:58:20Z",
+     "byline": "Matt Bowen",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50444042/nfl-week-14-odds-vikings-patriots-betting-preview-props"
+    },
+    {
+     "id": "50726494",
+     "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
+     "published": "2026-12-10T17:14:49Z",
+     "byline": "Aaron Schatz, Jordan Reid and NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects"
+    },
+    {
+     "id": "50726456",
+     "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
+     "published": "2026-12-10T11:39:27Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return"
+    },
+    {
      "id": "50735367",
      "headline": "Everyone except Drake Maye available vs. Vikings",
      "published": "2026-12-09T22:18:54Z",
@@ -578,48 +620,6 @@
      "published": "2026-12-09T15:53:55Z",
      "byline": "Jeremy Fowler and Dan Graziano",
      "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-08T22:33:38Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50723014",
-     "headline": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
-     "published": "2026-12-08T20:16:50Z",
-     "byline": "Jeff Legwold",
-     "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25"
-    },
-    {
-     "id": "50709288",
-     "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-     "published": "2026-12-08T14:46:33Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "50715453",
-     "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
-     "published": "2026-12-09T01:13:45Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
-     "published": "2026-12-08T11:59:11Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-     "id": "50679596",
-     "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
-     "published": "2026-12-08T00:05:15Z",
-     "byline": "Cameron Wolfe",
-     "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
     }
    ]
   },
@@ -656,12 +656,12 @@
      "a": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "TB",
       "name": "Lightning",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN+",
      "venue": "Benchmark International Arena",
@@ -969,9 +969,23 @@
    ],
    "news": [
     {
+     "id": "50734273",
+     "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
+     "published": "2026-12-10T15:34:43Z",
+     "byline": "Greg Wyshynski",
+     "url": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list"
+    },
+    {
+     "id": "50733011",
+     "headline": "NHL Tonight: What to watch in Penguins-Panthers, Capitals-Kraken, nine other games",
+     "published": "2026-12-10T10:58:06Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50733011/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50735491",
      "headline": "Bruins' David Pastrnak back on IR two games after return",
-     "published": "2026-12-09T22:42:56Z",
+     "published": "2026-12-10T12:24:56Z",
      "byline": "",
      "url": "https://www.espn.com/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return"
     },
@@ -1009,20 +1023,6 @@
      "published": "2026-12-07T11:06:02Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50706755/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50692561",
-     "headline": "NHL Tonight: Senators-Canadiens, Jets-Ducks top Sunday's schedule",
-     "published": "2026-12-06T11:44:31Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50692561/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50695121",
-     "headline": "Detroit Red Wings vs. Boston Bruins: Game Highlights",
-     "published": "2026-12-05T20:59:45Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50695121/game-highlights"
     }
    ]
   },
@@ -1129,6 +1129,13 @@
      "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
     },
     {
+     "id": "50328768",
+     "headline": "MLB free agency tracker: 2026-27 offseason trades, moves",
+     "published": "2026-12-10T17:50:18Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+    },
+    {
      "id": "50644599",
      "headline": "Ranking, contract projections for top remaining 2026-27 MLB free agents",
      "published": "2026-12-02T16:15:41Z",
@@ -1148,13 +1155,6 @@
      "published": "2026-12-02T05:08:23Z",
      "byline": "",
      "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
-    },
-    {
-     "id": "50328768",
-     "headline": "MLB free agency tracker: 2026-27 offseason trades, moves",
-     "published": "2026-12-02T15:39:04Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
     },
     {
      "id": "50541491",
