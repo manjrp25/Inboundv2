@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:17:42.927Z",
+ "updated": "2026-12-11T10:32:21.924Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -304,9 +304,16 @@
    ],
    "news": [
     {
+     "id": "50744588",
+     "headline": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
+     "published": "2026-12-10T21:15:45Z",
+     "byline": "Jamal Collier",
+     "url": "https://www.espn.com/nba/story/_/id/50744588/celtics-brad-stevens-happy-return-butler-nba-cup"
+    },
+    {
      "id": "49577473",
      "headline": "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
-     "published": "2026-12-10T18:46:20Z",
+     "published": "2026-12-10T20:22:47Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-final-highlights-updates"
     },
@@ -351,60 +358,33 @@
      "published": "2026-12-06T15:35:29Z",
      "byline": "Vincent Goodwill",
      "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
-    },
-    {
-     "id": "50699240",
-     "headline": "Boston Celtics vs. Detroit Pistons: Game Highlights",
-     "published": "2026-12-06T03:28:39Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50699240/game-highlights"
     }
    ]
   },
   "patriots": {
-   "record": "7-5",
+   "record": "7-6",
    "standing": "2nd in AFC East",
    "last": {
-    "id": "401873105",
-    "date": "2026-12-06T21:25Z",
-    "week": 13,
+    "id": "401873109",
+    "date": "2026-12-11T01:15Z",
+    "week": 14,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BUF",
-     "name": "Bills",
-     "score": 24
+     "abbr": "MIN",
+     "name": "Vikings",
+     "score": 10
     },
     "h": {
      "abbr": "NE",
      "name": "Patriots",
-     "score": 26
+     "score": 9
     },
-    "tv": "CBS",
+    "tv": "Prime Video",
     "venue": "Gillette Stadium",
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots"
    },
    "upcoming": [
-    {
-     "id": "401873109",
-     "date": "2026-12-11T01:15Z",
-     "week": 14,
-     "state": "pre",
-     "detail": "12/10 - 8:15 PM EST",
-     "a": {
-      "abbr": "MIN",
-      "name": "Vikings",
-      "score": 0
-     },
-     "h": {
-      "abbr": "NE",
-      "name": "Patriots",
-      "score": 0
-     },
-     "tv": "Prime Video",
-     "venue": "Gillette Stadium",
-     "link": "https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots"
-    },
     {
      "id": "401873139",
      "date": "2026-12-22T01:15Z",
@@ -464,6 +444,26 @@
      "tv": "",
      "venue": "Gillette Stadium",
      "link": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots"
+    },
+    {
+     "id": "401873180",
+     "date": "2027-01-10T05:00Z",
+     "week": 18,
+     "state": "pre",
+     "detail": "TBD",
+     "a": {
+      "abbr": "MIA",
+      "name": "Dolphins",
+      "score": null
+     },
+     "h": {
+      "abbr": "NE",
+      "name": "Patriots",
+      "score": null
+     },
+     "tv": "",
+     "venue": "Gillette Stadium",
+     "link": "https://www.espn.com/nfl/game/_/gameId/401873180/dolphins-patriots"
     }
    ],
    "results": [
@@ -562,13 +562,56 @@
      "home": true,
      "us": 26,
      "them": 24
+    },
+    {
+     "date": "2026-12-11T01:15Z",
+     "week": 14,
+     "opp": "MIN",
+     "home": true,
+     "us": 9,
+     "them": 10
     }
    ],
    "news": [
     {
+     "id": "50748887",
+     "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+     "published": "2026-12-11T06:58:32Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights"
+    },
+    {
+     "id": "50742425",
+     "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
+     "published": "2026-12-11T05:00:07Z",
+     "byline": "Mike Reiss and Kevin Seifert",
+     "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins"
+    },
+    {
+     "id": "50742398",
+     "headline": "Vikings prevail over Patriots in tight defensive battle",
+     "published": "2026-12-11T04:56:26Z",
+     "byline": "Mike Reiss and Kevin Seifert",
+     "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf"
+    },
+    {
+     "id": "40994229",
+     "headline": "What are the longest field goals in NFL history?",
+     "published": "2026-12-11T04:21:55Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
+    },
+    {
+     "id": "50744553",
+     "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
+     "published": "2026-12-11T00:23:45Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
+    },
+    {
      "id": "50718091",
      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-     "published": "2026-12-10T20:10:23Z",
+     "published": "2026-12-10T23:04:48Z",
      "byline": "Anthony Gharib",
      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
     },
@@ -585,88 +628,33 @@
      "published": "2026-12-10T14:22:52Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito"
-    },
-    {
-     "id": "50444042",
-     "headline": "How to bet Vikings-Patriots: Tips, analysis and our top prop plays",
-     "published": "2026-12-10T14:58:20Z",
-     "byline": "Matt Bowen",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50444042/nfl-week-14-odds-vikings-patriots-betting-preview-props"
-    },
-    {
-     "id": "50726494",
-     "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
-     "published": "2026-12-10T17:14:49Z",
-     "byline": "Aaron Schatz, Jordan Reid and NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects"
-    },
-    {
-     "id": "50726456",
-     "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
-     "published": "2026-12-10T11:39:27Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return"
-    },
-    {
-     "id": "50735367",
-     "headline": "Everyone except Drake Maye available vs. Vikings",
-     "published": "2026-12-09T22:18:54Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50735367/everyone-drake-maye-available-vs-vikings"
-    },
-    {
-     "id": "50722406",
-     "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-     "published": "2026-12-09T15:53:55Z",
-     "byline": "Jeremy Fowler and Dan Graziano",
-     "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026"
     }
    ]
   },
   "bruins": {
-   "record": "17-11-1",
-   "standing": "4th in Atlantic Division",
+   "record": "18-11-1",
+   "standing": "3rd in Atlantic Division",
    "last": {
-    "id": "401892883",
-    "date": "2026-12-09T00:00Z",
+    "id": "401892897",
+    "date": "2026-12-11T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 3
+     "score": 5
     },
     "h": {
-     "abbr": "FLA",
-     "name": "Panthers",
-     "score": 7
+     "abbr": "TB",
+     "name": "Lightning",
+     "score": 1
     },
     "tv": "ESPN+",
-    "venue": "Amerant Bank Arena",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892883/bruins-panthers"
+    "venue": "Benchmark International Arena",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892897/bruins-lightning"
    },
    "upcoming": [
-    {
-     "id": "401892897",
-     "date": "2026-12-11T00:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/10 - 7:00 PM EST",
-     "a": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 0
-     },
-     "h": {
-      "abbr": "TB",
-      "name": "Lightning",
-      "score": 0
-     },
-     "tv": "ESPN+",
-     "venue": "Benchmark International Arena",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892897/bruins-lightning"
-    },
     {
      "id": "401892909",
      "date": "2026-12-12T18:00Z",
@@ -726,6 +714,26 @@
      "tv": "TNT",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nhl/game/_/gameId/401892931/panthers-bruins"
+    },
+    {
+     "id": "401892946",
+     "date": "2026-12-18T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/17 - 7:00 PM EST",
+     "a": {
+      "abbr": "STL",
+      "name": "Blues",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins"
     }
    ],
    "results": [
@@ -965,9 +973,24 @@
      "home": false,
      "us": 3,
      "them": 7
+    },
+    {
+     "date": "2026-12-11T00:00Z",
+     "week": null,
+     "opp": "TB",
+     "home": false,
+     "us": 5,
+     "them": 1
     }
    ],
    "news": [
+    {
+     "id": "50747931",
+     "headline": "Boston Bruins vs. Tampa Bay Lightning: Game Highlights",
+     "published": "2026-12-11T03:00:21Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50747931/game-highlights"
+    },
     {
      "id": "50734273",
      "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
@@ -1016,13 +1039,6 @@
      "published": "2026-12-08T10:54:48Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50716112/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50706755",
-     "headline": "NHL Tonight: What to watch in each of Monday's four games",
-     "published": "2026-12-07T11:06:02Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50706755/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
