@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-11T10:32:21.924Z",
+ "updated": "2026-12-12T03:46:28.128Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
    "record": "16-8",
    "standing": "2nd in Atlantic Division",
    "last": {
-    "id": "401937079",
-    "date": "2026-12-09T00:00Z",
+    "id": "401909456",
+    "date": "2026-12-12T01:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BOS",
-     "name": "Celtics",
-     "score": 111
+     "abbr": "SA",
+     "name": "Spurs",
+     "score": 84
     },
     "h": {
-     "abbr": "ATL",
-     "name": "Hawks",
-     "score": 97
+     "abbr": "BOS",
+     "name": "Celtics",
+     "score": 94
     },
     "tv": "Prime Video",
-    "venue": "State Farm Arena",
-    "link": "https://www.espn.com/nba/game/_/gameId/401937079/celtics-hawks"
+    "venue": "Hinkle Fieldhouse",
+    "link": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
    },
    "upcoming": [
-    {
-     "id": "401909456",
-     "date": "2026-12-12T01:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/11 - 8:00 PM EST",
-     "a": {
-      "abbr": "SA",
-      "name": "Spurs",
-      "score": null
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": null
-     },
-     "tv": "Prime Video",
-     "venue": "Hinkle Fieldhouse",
-     "link": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
-    },
     {
      "id": "401910098",
      "date": "2026-12-13T20:00Z",
@@ -105,6 +85,26 @@
      "tv": "ESPN",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
+    },
+    {
+     "id": "401910136",
+     "date": "2026-12-19T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/18 - 7:30 PM EST",
+     "a": {
+      "abbr": "UTAH",
+      "name": "Jazz",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "KJZZ-TV",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics"
     }
    ],
    "results": [
@@ -300,9 +300,45 @@
      "home": false,
      "us": 111,
      "them": 97
+    },
+    {
+     "date": "2026-12-12T01:00Z",
+     "week": null,
+     "opp": "SA",
+     "home": true,
+     "us": 94,
+     "them": 84
     }
    ],
    "news": [
+    {
+     "id": "50744972",
+     "headline": "NBA Cup final: Live updates, top moments, highlights from Spurs-Celtics",
+     "published": "2026-12-12T00:00:23Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
+    },
+    {
+     "id": "50753335",
+     "headline": "Betting tips, picks to make for the Spurs-Celtics 2026 NBA Cup Final",
+     "published": "2026-12-11T18:35:05Z",
+     "byline": "Andre Snellings",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50753335/nba-cup-betting-advice-odds-spurs-celtics-props-lines"
+    },
+    {
+     "id": "50743336",
+     "headline": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
+     "published": "2026-12-11T23:03:30Z",
+     "byline": "Brian Windhorst and Tim MacMahon",
+     "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis"
+    },
+    {
+     "id": "50745002",
+     "headline": "NBA betting: Should you bet on the Spurs, Celtics to also make the NBA Finals?",
+     "published": "2026-12-11T11:47:33Z",
+     "byline": "Andre Snellings",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50745002/betting-nba-cup-finals-spurs-celtics-futures-advice"
+    },
     {
      "id": "50744588",
      "headline": "Celtics' Brad Stevens happy to return to Butler for NBA Cup Final",
@@ -330,34 +366,6 @@
      "published": "2026-12-09T12:07:27Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons"
-    },
-    {
-     "id": "50717440",
-     "headline": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
-     "published": "2026-12-09T13:10:36Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights"
-    },
-    {
-     "id": "50727809",
-     "headline": "Celtics beat Hawks behind Jayson Tatum to reach NBA Cup final",
-     "published": "2026-12-09T06:31:55Z",
-     "byline": "David Dennis Jr.",
-     "url": "https://www.espn.com/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final"
-    },
-    {
-     "id": "50727608",
-     "headline": "Boston Celtics vs. Atlanta Hawks: Game Highlights",
-     "published": "2026-12-09T02:48:13Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50727608/game-highlights"
-    },
-    {
-     "id": "50699248",
-     "headline": "Jayson Tatum takes 'big step' with efficient night in Celtics' NBA Cup win",
-     "published": "2026-12-06T15:35:29Z",
-     "byline": "Vincent Goodwill",
-     "url": "https://www.espn.com/nba/story/_/id/50699248/tatum-pritchard-combine-50-nba-cup-win-pistons"
     }
    ]
   },
@@ -574,60 +582,60 @@
    ],
    "news": [
     {
+     "id": "50718091",
+     "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+     "published": "2026-12-11T21:34:16Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
+    },
+    {
+     "id": "50752107",
+     "headline": "Vrabel not worried about the loss to the Vikings",
+     "published": "2026-12-11T15:18:14Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50752107/vrabel-not-worried-loss-vikings"
+    },
+    {
+     "id": "50709288",
+     "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+     "published": "2026-12-11T14:05:46Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
+    },
+    {
+     "id": "50751522",
+     "headline": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
+     "published": "2026-12-11T14:09:13Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50751522/orlovsky-expect-patriots-make-playoffs-stagnant-offense"
+    },
+    {
+     "id": "40699880",
+     "headline": "Fantasy football buzz: Reason for concern as Vikings do just enough to win?",
+     "published": "2026-12-11T13:32:06Z",
+     "byline": "ESPN Fantasy",
+     "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
+    },
+    {
+     "id": "50741922",
+     "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+     "published": "2026-12-11T15:22:07Z",
+     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+     "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+     "published": "2026-12-11T11:49:30Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
      "id": "50748887",
      "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
      "published": "2026-12-11T06:58:32Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50748887/game-highlights"
-    },
-    {
-     "id": "50742425",
-     "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
-     "published": "2026-12-11T05:00:07Z",
-     "byline": "Mike Reiss and Kevin Seifert",
-     "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins"
-    },
-    {
-     "id": "50742398",
-     "headline": "Vikings prevail over Patriots in tight defensive battle",
-     "published": "2026-12-11T04:56:26Z",
-     "byline": "Mike Reiss and Kevin Seifert",
-     "url": "https://www.espn.com/nfl/story/_/id/50742398/patriots-vikings-tommy-devito-kirk-cousins-tnf"
-    },
-    {
-     "id": "40994229",
-     "headline": "What are the longest field goals in NFL history?",
-     "published": "2026-12-11T04:21:55Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-     "id": "50744553",
-     "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-     "published": "2026-12-11T00:23:45Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
-    },
-    {
-     "id": "50718091",
-     "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-     "published": "2026-12-10T23:04:48Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-10T14:17:03Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50741522",
-     "headline": "Will Compton: Vikings defense will be 'tallest test' for Tommy DeVito",
-     "published": "2026-12-10T14:22:52Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50741522/vikings-defense-tallest-test-tommy-devito"
     }
    ]
   },
@@ -985,6 +993,20 @@
    ],
    "news": [
     {
+     "id": "50742424",
+     "headline": "NHL Power Rankings: 32 teams, 32 categories in which each leads",
+     "published": "2026-12-11T10:58:42Z",
+     "byline": "Sach Chandan",
+     "url": "https://www.espn.com/nhl/story/_/id/50742424/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
+    },
+    {
+     "id": "50742928",
+     "headline": "NHL Tonight: It's Round 4 of Sharks-Kings, plus three other games on the schedule",
+     "published": "2026-12-11T13:42:44Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50742928/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50747931",
      "headline": "Boston Bruins vs. Tampa Bay Lightning: Game Highlights",
      "published": "2026-12-11T03:00:21Z",
@@ -1008,7 +1030,7 @@
     {
      "id": "50735491",
      "headline": "Bruins' David Pastrnak back on IR two games after return",
-     "published": "2026-12-10T12:24:56Z",
+     "published": "2026-12-11T14:20:54Z",
      "byline": "",
      "url": "https://www.espn.com/nhl/story/_/id/50735491/bruins-david-pastrnak-back-ir-two-games-return"
     },
@@ -1025,20 +1047,6 @@
      "published": "2026-12-09T02:58:14Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50727808/game-highlights"
-    },
-    {
-     "id": "50716840",
-     "headline": "NHL trade tiers: Could we see another superstar on the move?",
-     "published": "2026-12-08T15:00:33Z",
-     "byline": "Greg Wyshynski",
-     "url": "https://www.espn.com/nhl/story/_/id/50716840/nhl-2026-27-trades-rankings-tiers-top-players-free-agents-contracts"
-    },
-    {
-     "id": "50716112",
-     "headline": "NHL Tonight: Blues-Avalanche, Wild-Oilers highlight 10-game Tuesday schedule",
-     "published": "2026-12-08T10:54:48Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50716112/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
@@ -1131,6 +1139,13 @@
    "results": [],
    "news": [
     {
+     "id": "50741502",
+     "headline": "Stock Watch: Where all 30 MLB teams stand after pre-lockout moves",
+     "published": "2026-12-11T16:37:50Z",
+     "byline": "Bradford Doolittle",
+     "url": "https://www.espn.com/mlb/story/_/id/50741502/ranking-teams-offseason-lockout-2027-projections"
+    },
+    {
      "id": "50666972",
      "headline": "Veterans of '94 MLB strike impart wisdom to current players",
      "published": "2026-12-02T21:00:48Z",
@@ -1178,13 +1193,6 @@
      "published": "2026-11-24T18:28:51Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/mlb/story/_/id/50541491/offseason-trades-lockout-red-sox-yankees"
-    },
-    {
-     "id": "50523687",
-     "headline": "Red Sox acquire catcher Nick Fortes in trade with Rays",
-     "published": "2026-11-18T22:31:31Z",
-     "byline": "",
-     "url": "https://www.espn.com/mlb/story/_/id/50523687/red-sox-acquire-catcher-nick-fortes-trade-rays"
     }
    ]
   }
