@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-13T08:06:47.328Z",
+ "updated": "2026-12-13T23:49:33.061Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "16-8",
+   "record": "17-8",
    "standing": "2nd in Atlantic Division",
    "last": {
-    "id": "401909456",
-    "date": "2026-12-12T01:00Z",
+    "id": "401910098",
+    "date": "2026-12-13T20:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "SA",
-     "name": "Spurs",
-     "score": 84
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 94
+     "score": 115
     },
-    "tv": "Prime Video",
-    "venue": "Hinkle Fieldhouse",
-    "link": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
+    "h": {
+     "abbr": "BKN",
+     "name": "Nets",
+     "score": 105
+    },
+    "tv": "DAZN (YES)",
+    "venue": "Barclays Center",
+    "link": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets"
    },
    "upcoming": [
-    {
-     "id": "401910098",
-     "date": "2026-12-13T20:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/13 - 3:00 PM EST",
-     "a": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": null
-     },
-     "h": {
-      "abbr": "BKN",
-      "name": "Nets",
-      "score": null
-     },
-     "tv": "DAZN (YES)",
-     "venue": "Barclays Center",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets"
-    },
     {
      "id": "401910107",
      "date": "2026-12-15T00:30Z",
@@ -105,6 +85,26 @@
      "tv": "KJZZ-TV",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics"
+    },
+    {
+     "id": "401910156",
+     "date": "2026-12-21T01:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/20 - 8:00 PM EST",
+     "a": {
+      "abbr": "DET",
+      "name": "Pistons",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics"
     }
    ],
    "results": [
@@ -308,9 +308,24 @@
      "home": true,
      "us": 94,
      "them": 84
+    },
+    {
+     "date": "2026-12-13T20:00Z",
+     "week": null,
+     "opp": "BKN",
+     "home": false,
+     "us": 115,
+     "them": 105
     }
    ],
    "news": [
+    {
+     "id": "50774022",
+     "headline": "Boston Celtics vs. Brooklyn Nets: Game Highlights",
+     "published": "2026-12-13T22:51:11Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50774022/game-highlights"
+    },
     {
      "id": "50755606",
      "headline": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
@@ -359,13 +374,6 @@
      "published": "2026-12-11T23:03:30Z",
      "byline": "Brian Windhorst and Tim MacMahon",
      "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis"
-    },
-    {
-     "id": "50745002",
-     "headline": "NBA betting: Should you bet on the Spurs, Celtics to also make the NBA Finals?",
-     "published": "2026-12-11T11:47:33Z",
-     "byline": "Andre Snellings",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50745002/betting-nba-cup-finals-spurs-celtics-futures-advice"
     }
    ]
   },
@@ -582,107 +590,87 @@
    ],
    "news": [
     {
-     "id": "50718091",
-     "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-     "published": "2026-12-12T20:47:26Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
-    },
-    {
-     "id": "50752107",
-     "headline": "Vrabel not worried about the loss to the Vikings",
-     "published": "2026-12-11T15:18:14Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50752107/vrabel-not-worried-loss-vikings"
-    },
-    {
-     "id": "50709288",
-     "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
-     "published": "2026-12-11T14:05:46Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "50751522",
-     "headline": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
-     "published": "2026-12-11T14:09:13Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50751522/orlovsky-expect-patriots-make-playoffs-stagnant-offense"
-    },
-    {
      "id": "40699880",
-     "headline": "Fantasy football buzz: Reason for concern as Vikings do just enough to win?",
-     "published": "2026-12-11T13:32:06Z",
+     "headline": "Fantasy football buzz: Leading scorers for Week 14 through Sunday's early games",
+     "published": "2026-12-13T21:44:59Z",
      "byline": "ESPN Fantasy",
      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
     },
     {
-     "id": "50741922",
-     "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-     "published": "2026-12-11T15:22:07Z",
-     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
+     "id": "50744553",
+     "headline": "NFL Week 14 arrivals: Raiders' Fernando Mendoza wears silver and black suit",
+     "published": "2026-12-13T19:55:46Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
+    },
+    {
+     "id": "50770379",
+     "headline": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury",
+     "published": "2026-12-13T17:45:12Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury"
+    },
+    {
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+     "published": "2026-12-13T16:54:08Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+    },
+    {
+     "id": "50119009",
+     "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+     "published": "2026-12-13T16:36:27Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
+    },
+    {
+     "id": "50768834",
+     "headline": "Sources: Mike Tomlin's contract a deterrent as he, Belichick could draw interest",
+     "published": "2026-12-13T18:50:49Z",
+     "byline": "Adam Schefter",
+     "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams"
+    },
+    {
+     "id": "50705161",
+     "headline": "Ranking the top 10 catches in Super Bowl history: David Tyree, Isaac Bruce, more",
+     "published": "2026-12-13T16:38:06Z",
+     "byline": "John Keim and Nick Wagoner",
+     "url": "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history"
     },
     {
      "id": "49794361",
      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-     "published": "2026-12-11T11:49:30Z",
+     "published": "2026-12-13T19:11:38Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-     "id": "50742425",
-     "headline": "Week 14 TNF Vikings at Patriots: Highlights, key plays",
-     "published": "2026-12-11T05:00:07Z",
-     "byline": "Mike Reiss and Kevin Seifert",
-     "url": "https://www.espn.com/nfl/story/_/id/50742425/nfl-thursday-night-football-vikings-patriots-devito-cousins"
     }
    ]
   },
   "bruins": {
-   "record": "18-12-1",
+   "record": "18-13-1",
    "standing": "5th in Atlantic Division",
    "last": {
-    "id": "401892909",
-    "date": "2026-12-12T18:00Z",
+    "id": "401892922",
+    "date": "2026-12-13T18:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "NJ",
-     "name": "Devils",
-     "score": 5
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 3
+     "score": 1
     },
-    "tv": "MSGSN",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892909/devils-bruins"
+    "h": {
+     "abbr": "CAR",
+     "name": "Hurricanes",
+     "score": 4
+    },
+    "tv": "CARNHL",
+    "venue": "Lenovo Center",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892922/bruins-hurricanes"
    },
    "upcoming": [
-    {
-     "id": "401892922",
-     "date": "2026-12-13T18:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/13 - 1:00 PM EST",
-     "a": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": null
-     },
-     "h": {
-      "abbr": "CAR",
-      "name": "Hurricanes",
-      "score": null
-     },
-     "tv": "CARNHL",
-     "venue": "Lenovo Center",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892922/bruins-hurricanes"
-    },
     {
      "id": "401892931",
      "date": "2026-12-16T00:00Z",
@@ -742,6 +730,26 @@
      "tv": "ESPN+",
      "venue": "Prudential Center",
      "link": "https://www.espn.com/nhl/game/_/gameId/401892961/bruins-devils"
+    },
+    {
+     "id": "401892970",
+     "date": "2026-12-20T18:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/20 - 1:00 PM EST",
+     "a": {
+      "abbr": "PHI",
+      "name": "Flyers",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892970/flyers-bruins"
     }
    ],
    "results": [
@@ -997,9 +1005,31 @@
      "home": true,
      "us": 3,
      "them": 5
+    },
+    {
+     "date": "2026-12-13T18:00Z",
+     "week": null,
+     "opp": "CAR",
+     "home": false,
+     "us": 1,
+     "them": 4
     }
    ],
    "news": [
+    {
+     "id": "50772290",
+     "headline": "Boston Bruins vs. Carolina Hurricanes: Game Highlights",
+     "published": "2026-12-13T20:50:13Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50772290/game-highlights"
+    },
+    {
+     "id": "50761305",
+     "headline": "NHL Tonight: What to watch in each of Sunday's four games",
+     "published": "2026-12-13T10:50:31Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50761305/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
     {
      "id": "50763319",
      "headline": "New Jersey Devils vs. Boston Bruins: Game Highlights",
@@ -1041,20 +1071,6 @@
      "published": "2026-12-11T03:00:21Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50747931/game-highlights"
-    },
-    {
-     "id": "50734273",
-     "headline": "Wysh List: Preseason bold predictions heat check for all 32 NHL teams",
-     "published": "2026-12-10T15:34:43Z",
-     "byline": "Greg Wyshynski",
-     "url": "https://www.espn.com/nhl/story/_/id/50734273/nhl-2026-27-predictions-picks-playoffs-stats-awards-playoffs-stanley-cup-wysh-list"
-    },
-    {
-     "id": "50733011",
-     "headline": "NHL Tonight: What to watch in Penguins-Panthers, Capitals-Kraken, nine other games",
-     "published": "2026-12-10T10:58:06Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50733011/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
