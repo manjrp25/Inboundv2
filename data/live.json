@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:49:33.061Z",
+ "updated": "2026-12-14T12:58:59.198Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -320,6 +320,20 @@
    ],
    "news": [
     {
+     "id": "50776378",
+     "headline": "How an NBA Cup run turned around the Boston Celtics' season",
+     "published": "2026-12-14T11:53:37Z",
+     "byline": "Jamal Collier",
+     "url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around"
+    },
+    {
+     "id": "50771971",
+     "headline": "NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in",
+     "published": "2026-12-14T12:37:21Z",
+     "byline": "Ben Golliver",
+     "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
+    },
+    {
      "id": "50774022",
      "headline": "Boston Celtics vs. Brooklyn Nets: Game Highlights",
      "published": "2026-12-13T22:51:11Z",
@@ -360,20 +374,6 @@
      "published": "2026-12-12T04:13:00Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
-    },
-    {
-     "id": "50753335",
-     "headline": "Betting tips, picks to make for the Spurs-Celtics 2026 NBA Cup Final",
-     "published": "2026-12-11T18:35:05Z",
-     "byline": "Andre Snellings",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50753335/nba-cup-betting-advice-odds-spurs-celtics-props-lines"
-    },
-    {
-     "id": "50743336",
-     "headline": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets",
-     "published": "2026-12-11T23:03:30Z",
-     "byline": "Brian Windhorst and Tim MacMahon",
-     "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis"
     }
    ]
   },
@@ -590,23 +590,37 @@
    ],
    "news": [
     {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+     "published": "2026-12-14T11:00:07Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
      "id": "40699880",
-     "headline": "Fantasy football buzz: Leading scorers for Week 14 through Sunday's early games",
-     "published": "2026-12-13T21:44:59Z",
+     "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
+     "published": "2026-12-14T06:04:16Z",
      "byline": "ESPN Fantasy",
      "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
     },
     {
+     "id": "50770748",
+     "headline": "Judging overreactions to NFL Week 14: Mahomes-Burrow rematch, Anthony Richardson",
+     "published": "2026-12-14T01:32:18Z",
+     "byline": "Dan Graziano",
+     "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch"
+    },
+    {
      "id": "50744553",
-     "headline": "NFL Week 14 arrivals: Raiders' Fernando Mendoza wears silver and black suit",
-     "published": "2026-12-13T19:55:46Z",
+     "headline": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
+     "published": "2026-12-14T00:35:54Z",
      "byline": "ESPN Staff",
      "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
     },
     {
      "id": "50770379",
      "headline": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury",
-     "published": "2026-12-13T17:45:12Z",
+     "published": "2026-12-14T12:00:27Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury"
     },
@@ -630,20 +644,6 @@
      "published": "2026-12-13T18:50:49Z",
      "byline": "Adam Schefter",
      "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams"
-    },
-    {
-     "id": "50705161",
-     "headline": "Ranking the top 10 catches in Super Bowl history: David Tyree, Isaac Bruce, more",
-     "published": "2026-12-13T16:38:06Z",
-     "byline": "John Keim and Nick Wagoner",
-     "url": "https://www.espn.com/nfl/story/_/id/50705161/top-10-super-bowl-catches-history"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-     "published": "2026-12-13T19:11:38Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
    ]
   },
@@ -1017,6 +1017,13 @@
    ],
    "news": [
     {
+     "id": "50770616",
+     "headline": "NHL Tonight: Mammoth-Avalanche highlights Monday's five-game slate",
+     "published": "2026-12-14T10:57:16Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50770616/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50772290",
      "headline": "Boston Bruins vs. Carolina Hurricanes: Game Highlights",
      "published": "2026-12-13T20:50:13Z",
@@ -1064,13 +1071,6 @@
      "published": "2026-12-11T13:42:44Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50742928/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50747931",
-     "headline": "Boston Bruins vs. Tampa Bay Lightning: Game Highlights",
-     "published": "2026-12-11T03:00:21Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50747931/game-highlights"
     }
    ]
   },
