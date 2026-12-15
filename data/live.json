@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-14T12:58:59.198Z",
+ "updated": "2026-12-15T10:45:20.798Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "17-8",
-   "standing": "2nd in Atlantic Division",
+   "record": "18-8",
+   "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910098",
-    "date": "2026-12-13T20:00Z",
+    "id": "401910107",
+    "date": "2026-12-15T00:30Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BOS",
-     "name": "Celtics",
-     "score": 115
+     "abbr": "WSH",
+     "name": "Wizards",
+     "score": 103
     },
     "h": {
-     "abbr": "BKN",
-     "name": "Nets",
-     "score": 105
+     "abbr": "BOS",
+     "name": "Celtics",
+     "score": 134
     },
-    "tv": "DAZN (YES)",
-    "venue": "Barclays Center",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910098/celtics-nets"
+    "tv": "MNMT",
+    "venue": "TD Garden",
+    "link": "https://www.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
    },
    "upcoming": [
-    {
-     "id": "401910107",
-     "date": "2026-12-15T00:30Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/14 - 7:30 PM EST",
-     "a": {
-      "abbr": "WSH",
-      "name": "Wizards",
-      "score": null
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": null
-     },
-     "tv": "MNMT",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
-    },
     {
      "id": "401910117",
      "date": "2026-12-17T00:00Z",
@@ -105,6 +85,26 @@
      "tv": "",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics"
+    },
+    {
+     "id": "401910175",
+     "date": "2026-12-24T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/23 - 7:30 PM EST",
+     "a": {
+      "abbr": "POR",
+      "name": "Trail Blazers",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "BlazerVision",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics"
     }
    ],
    "results": [
@@ -316,20 +316,35 @@
      "home": false,
      "us": 115,
      "them": 105
+    },
+    {
+     "date": "2026-12-15T00:30Z",
+     "week": null,
+     "opp": "WSH",
+     "home": true,
+     "us": 134,
+     "them": 103
     }
    ],
    "news": [
     {
+     "id": "50785481",
+     "headline": "Washington Wizards vs. Boston Celtics: Game Highlights",
+     "published": "2026-12-15T03:11:24Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50785481/game-highlights"
+    },
+    {
      "id": "50776378",
      "headline": "How an NBA Cup run turned around the Boston Celtics' season",
-     "published": "2026-12-14T11:53:37Z",
+     "published": "2026-12-14T13:28:44Z",
      "byline": "Jamal Collier",
      "url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around"
     },
     {
      "id": "50771971",
      "headline": "NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in",
-     "published": "2026-12-14T12:37:21Z",
+     "published": "2026-12-14T15:34:47Z",
      "byline": "Ben Golliver",
      "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
     },
@@ -367,13 +382,6 @@
      "published": "2026-12-12T04:03:36Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50757493/game-highlights"
-    },
-    {
-     "id": "50744972",
-     "headline": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
-     "published": "2026-12-12T04:13:00Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
     }
    ]
   },
@@ -590,6 +598,48 @@
    ],
    "news": [
     {
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+     "published": "2026-12-15T00:09:57Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+    },
+    {
+     "id": "50744553",
+     "headline": "NFL Week 14 arrivals: Jalen Ramsey arrives to Steelers-Jaguars in style",
+     "published": "2026-12-14T23:55:38Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
+    },
+    {
+     "id": "50119009",
+     "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+     "published": "2026-12-14T20:06:50Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
+    },
+    {
+     "id": "50782139",
+     "headline": "Patriots release 6th-year defensive tackle Christian Barmore",
+     "published": "2026-12-15T01:44:38Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50782139/sources-patriots-release-starting-dt-christian-barmore"
+    },
+    {
+     "id": "49545945",
+     "headline": "How active NFL players continue to redefine all-time sack list",
+     "published": "2026-12-14T16:03:50Z",
+     "byline": "Sarah Barshop",
+     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
+    },
+    {
+     "id": "50780613",
+     "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+     "published": "2026-12-14T18:40:01Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+    },
+    {
      "id": "49794361",
      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
      "published": "2026-12-14T11:00:07Z",
@@ -597,53 +647,11 @@
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
-     "id": "40699880",
-     "headline": "Fantasy football buzz: Week 14's leading scorers through \"Sunday Night Football\"",
-     "published": "2026-12-14T06:04:16Z",
-     "byline": "ESPN Fantasy",
-     "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis"
-    },
-    {
      "id": "50770748",
      "headline": "Judging overreactions to NFL Week 14: Mahomes-Burrow rematch, Anthony Richardson",
      "published": "2026-12-14T01:32:18Z",
      "byline": "Dan Graziano",
      "url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch"
-    },
-    {
-     "id": "50744553",
-     "headline": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
-     "published": "2026-12-14T00:35:54Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
-    },
-    {
-     "id": "50770379",
-     "headline": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury",
-     "published": "2026-12-14T12:00:27Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-13T16:54:08Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50119009",
-     "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
-     "published": "2026-12-13T16:36:27Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
-    },
-    {
-     "id": "50768834",
-     "headline": "Sources: Mike Tomlin's contract a deterrent as he, Belichick could draw interest",
-     "published": "2026-12-13T18:50:49Z",
-     "byline": "Adam Schefter",
-     "url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams"
     }
    ]
   },
@@ -1017,6 +1025,13 @@
    ],
    "news": [
     {
+     "id": "50771655",
+     "headline": "Overheard at the NHL board of governors meetings: Expansion, succession, playoff format, more",
+     "published": "2026-12-14T19:02:24Z",
+     "byline": "Emily Kaplan and Greg Wyshynski",
+     "url": "https://www.espn.com/nhl/story/_/id/50771655/nhl-2026-27-board-governors-expansion-playoffs-rules-gary-bettman-succession"
+    },
+    {
      "id": "50770616",
      "headline": "NHL Tonight: Mammoth-Avalanche highlights Monday's five-game slate",
      "published": "2026-12-14T10:57:16Z",
@@ -1064,13 +1079,6 @@
      "published": "2026-12-11T10:58:42Z",
      "byline": "Sach Chandan",
      "url": "https://www.espn.com/nhl/story/_/id/50742424/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
-    },
-    {
-     "id": "50742928",
-     "headline": "NHL Tonight: It's Round 4 of Sharks-Kings, plus three other games on the schedule",
-     "published": "2026-12-11T13:42:44Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50742928/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
