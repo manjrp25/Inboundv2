@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:52:43.242Z",
+ "updated": "2026-12-16T15:51:22.201Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -328,6 +328,20 @@
    ],
    "news": [
     {
+     "id": "50792577",
+     "headline": "The fight life of Joe Mazzulla",
+     "published": "2026-12-16T14:11:10Z",
+     "byline": "Ryan Hockensmith",
+     "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
+    },
+    {
+     "id": "50790752",
+     "headline": "NBA Power Rankings: Every team's most impactful bench player",
+     "published": "2026-12-16T13:25:46Z",
+     "byline": "NBA Insiders",
+     "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
+    },
+    {
      "id": "50790895",
      "headline": "NBA trade deadline: Every player who can and cannot be dealt",
      "published": "2026-12-15T23:12:29Z",
@@ -368,20 +382,6 @@
      "published": "2026-12-14T15:34:47Z",
      "byline": "Ben Golliver",
      "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
-    },
-    {
-     "id": "50774022",
-     "headline": "Boston Celtics vs. Brooklyn Nets: Game Highlights",
-     "published": "2026-12-13T22:51:11Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50774022/game-highlights"
-    },
-    {
-     "id": "50755606",
-     "headline": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
-     "published": "2026-12-12T07:27:42Z",
-     "byline": "Ben Golliver",
-     "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers"
     }
    ]
   },
@@ -418,12 +418,12 @@
      "a": {
       "abbr": "NE",
       "name": "Patriots",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "KC",
       "name": "Chiefs",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN",
      "venue": "Arrowhead Stadium",
@@ -598,6 +598,13 @@
    ],
    "news": [
     {
+     "id": "50792623",
+     "headline": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
+     "published": "2026-12-16T15:06:46Z",
+     "byline": "Field Yates",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
+    },
+    {
      "id": "50726456",
      "headline": "Bad luck or sign of things to come? A.J. Brown's first six months with Patriots",
      "published": "2026-12-15T21:45:45Z",
@@ -645,13 +652,6 @@
      "published": "2026-12-15T16:43:24Z",
      "byline": "NFL Nation",
      "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14",
-     "published": "2026-12-15T12:00:48Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
    ]
   },
@@ -1034,6 +1034,13 @@
    ],
    "news": [
     {
+     "id": "50794854",
+     "headline": "Florida Panthers vs. Boston Bruins: Game Highlights",
+     "published": "2026-12-16T03:04:29Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50794854/game-highlights"
+    },
+    {
      "id": "50780742",
      "headline": "NHL Awards Watch: Cole Hutson-mania has arrived",
      "published": "2026-12-15T15:45:01Z",
@@ -1081,13 +1088,6 @@
      "published": "2026-12-12T20:59:58Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50763319/game-highlights"
-    },
-    {
-     "id": "50760753",
-     "headline": "Bruins' Nikita Zadorov out at least two months with forearm fracture",
-     "published": "2026-12-12T16:41:26Z",
-     "byline": "Ryan Clark",
-     "url": "https://www.espn.com/nhl/story/_/id/50760753/bruins-nikita-zadorov-least-two-months-fracture"
     }
    ]
   },
