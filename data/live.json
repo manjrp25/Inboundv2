@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:51:22.201Z",
+ "updated": "2026-12-16T22:56:44.456Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -35,12 +35,12 @@
      "a": {
       "abbr": "WSH",
       "name": "Wizards",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN",
      "venue": "TD Garden",
@@ -328,16 +328,23 @@
    ],
    "news": [
     {
+     "id": "44679680",
+     "headline": "Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP",
+     "published": "2026-12-16T19:41:31Z",
+     "byline": "Doug Greenberg",
+     "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
+    },
+    {
      "id": "50792577",
      "headline": "The fight life of Joe Mazzulla",
-     "published": "2026-12-16T14:11:10Z",
+     "published": "2026-12-16T19:07:54Z",
      "byline": "Ryan Hockensmith",
      "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
     },
     {
      "id": "50790752",
      "headline": "NBA Power Rankings: Every team's most impactful bench player",
-     "published": "2026-12-16T13:25:46Z",
+     "published": "2026-12-16T16:40:45Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
     },
@@ -375,13 +382,6 @@
      "published": "2026-12-14T13:28:44Z",
      "byline": "Jamal Collier",
      "url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around"
-    },
-    {
-     "id": "50771971",
-     "headline": "NBA newcomer rankings: Where LeBron, Giannis, PG-13, AD, top rookies check in",
-     "published": "2026-12-14T15:34:47Z",
-     "byline": "Ben Golliver",
-     "url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers"
     }
    ]
   },
@@ -598,9 +598,23 @@
    ],
    "news": [
     {
+     "id": "50801803",
+     "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
+     "published": "2026-12-16T21:44:48Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip"
+    },
+    {
+     "id": "50780613",
+     "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+     "published": "2026-12-16T17:12:25Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+    },
+    {
      "id": "50792623",
      "headline": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
-     "published": "2026-12-16T15:06:46Z",
+     "published": "2026-12-16T16:14:04Z",
      "byline": "Field Yates",
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
     },
@@ -638,20 +652,6 @@
      "published": "2026-12-15T23:00:45Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs"
-    },
-    {
-     "id": "50781944",
-     "headline": "Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
-     "published": "2026-12-15T11:33:55Z",
-     "byline": "Mike Kaye and Ryan McFadden",
-     "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu"
-    },
-    {
-     "id": "50783370",
-     "headline": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
-     "published": "2026-12-15T16:43:24Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
     }
    ]
   },
@@ -1034,6 +1034,13 @@
    ],
    "news": [
     {
+     "id": "50790133",
+     "headline": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
+     "published": "2026-12-16T11:08:18Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50790133/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50794854",
      "headline": "Florida Panthers vs. Boston Bruins: Game Highlights",
      "published": "2026-12-16T03:04:29Z",
@@ -1081,13 +1088,6 @@
      "published": "2026-12-13T10:50:31Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50761305/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50763319",
-     "headline": "New Jersey Devils vs. Boston Bruins: Game Highlights",
-     "published": "2026-12-12T20:59:58Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50763319/game-highlights"
     }
    ]
   },
@@ -1180,6 +1180,13 @@
    "results": [],
    "news": [
     {
+     "id": "50781417",
+     "headline": "Kiley McDaniel's 2026 MLB All-Prospect Team",
+     "published": "2026-12-16T11:52:33Z",
+     "byline": "Kiley McDaniel",
+     "url": "https://www.espn.com/mlb/story/_/id/50781417/all-prospect-team-top-minor-leaguers"
+    },
+    {
      "id": "50741502",
      "headline": "Stock Watch: Where all 30 MLB teams stand after pre-lockout moves",
      "published": "2026-12-11T16:37:50Z",
@@ -1227,13 +1234,6 @@
      "published": "2026-12-02T05:08:23Z",
      "byline": "",
      "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
-    },
-    {
-     "id": "50541491",
-     "headline": "One trade ESPN experts would make before MLB lockout",
-     "published": "2026-11-24T18:28:51Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/mlb/story/_/id/50541491/offseason-trades-lockout-red-sox-yankees"
     }
    ]
   }
