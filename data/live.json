@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:52:49.230Z",
+ "updated": "2026-12-17T16:19:57.226Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -336,6 +336,13 @@
    ],
    "news": [
     {
+     "id": "50809331",
+     "headline": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+     "published": "2026-12-17T15:33:47Z",
+     "byline": "",
+     "url": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension"
+    },
+    {
      "id": "50805272",
      "headline": "Celtics take down Wizards for 7th straight win",
      "published": "2026-12-17T02:57:55Z",
@@ -383,13 +390,6 @@
      "published": "2026-12-15T22:42:15Z",
      "byline": "Bobby Marks",
      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
-    },
-    {
-     "id": "50785481",
-     "headline": "Washington Wizards vs. Boston Celtics: Game Highlights",
-     "published": "2026-12-15T03:11:24Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50785481/game-highlights"
     }
    ]
   },
@@ -696,12 +696,12 @@
      "a": {
       "abbr": "STL",
       "name": "Blues",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN+",
      "venue": "TD Garden",
@@ -1042,6 +1042,13 @@
    ],
    "news": [
     {
+     "id": "50800552",
+     "headline": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
+     "published": "2026-12-17T10:57:15Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50790133",
      "headline": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
      "published": "2026-12-16T11:08:18Z",
@@ -1089,13 +1096,6 @@
      "published": "2026-12-13T20:50:13Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50772290/game-highlights"
-    },
-    {
-     "id": "50761305",
-     "headline": "NHL Tonight: What to watch in each of Sunday's four games",
-     "published": "2026-12-13T10:50:31Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50761305/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
