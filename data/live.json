@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-16T22:56:44.456Z",
+ "updated": "2026-12-17T03:08:21.846Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "18-8",
+   "record": "19-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910107",
-    "date": "2026-12-15T00:30Z",
+    "id": "401910117",
+    "date": "2026-12-17T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
      "abbr": "WSH",
      "name": "Wizards",
-     "score": 103
+     "score": 114
     },
     "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 134
+     "score": 119
     },
-    "tv": "MNMT",
+    "tv": "ESPN",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910107/wizards-celtics"
+    "link": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
    },
    "upcoming": [
-    {
-     "id": "401910117",
-     "date": "2026-12-17T00:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/16 - 7:00 PM EST",
-     "a": {
-      "abbr": "WSH",
-      "name": "Wizards",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 0
-     },
-     "tv": "ESPN",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
-    },
     {
      "id": "401910136",
      "date": "2026-12-19T00:30Z",
@@ -105,6 +85,26 @@
      "tv": "BlazerVision",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics"
+    },
+    {
+     "id": "401909098",
+     "date": "2026-12-25T19:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/25 - 2:30 PM EST",
+     "a": {
+      "abbr": "MIA",
+      "name": "Heat",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "ABC",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics"
     }
    ],
    "results": [
@@ -324,9 +324,24 @@
      "home": true,
      "us": 134,
      "them": 103
+    },
+    {
+     "date": "2026-12-17T00:00Z",
+     "week": null,
+     "opp": "WSH",
+     "home": true,
+     "us": 119,
+     "them": 114
     }
    ],
    "news": [
+    {
+     "id": "50805272",
+     "headline": "Celtics take down Wizards for 7th straight win",
+     "published": "2026-12-17T02:57:55Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50805272/celtics-take-wizards-7th-straight-win"
+    },
     {
      "id": "44679680",
      "headline": "Updated NBA championship, MVP odds: Celtics gaining ground; Tatum fourth for MVP",
@@ -336,8 +351,8 @@
     },
     {
      "id": "50792577",
-     "headline": "The fight life of Joe Mazzulla",
-     "published": "2026-12-16T19:07:54Z",
+     "headline": "The fight life of Celtics coach Joe Mazzulla",
+     "published": "2026-12-16T23:46:59Z",
      "byline": "Ryan Hockensmith",
      "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
     },
@@ -375,13 +390,6 @@
      "published": "2026-12-15T03:11:24Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50785481/game-highlights"
-    },
-    {
-     "id": "50776378",
-     "headline": "How an NBA Cup run turned around the Boston Celtics' season",
-     "published": "2026-12-14T13:28:44Z",
-     "byline": "Jamal Collier",
-     "url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around"
     }
    ]
   },
@@ -598,6 +606,13 @@
    ],
    "news": [
     {
+     "id": "50803975",
+     "headline": "Why the Pats chose Henderson over Brown for final roster spot",
+     "published": "2026-12-17T00:41:20Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50803975/why-pats-chose-henderson-brown-final-roster-spot"
+    },
+    {
      "id": "50801803",
      "headline": "Drake Maye to join Patriots on Kansas City trip in latest step in QB's recovery",
      "published": "2026-12-16T21:44:48Z",
@@ -645,13 +660,6 @@
      "published": "2026-12-15T21:59:21Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50792130/why-aj-brown-rest-regular-season"
-    },
-    {
-     "id": "50791927",
-     "headline": "Brown's regular season over as Patriots use last IR-return move on Henderson",
-     "published": "2026-12-15T23:00:45Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs"
     }
    ]
   },
@@ -1182,7 +1190,7 @@
     {
      "id": "50781417",
      "headline": "Kiley McDaniel's 2026 MLB All-Prospect Team",
-     "published": "2026-12-16T11:52:33Z",
+     "published": "2026-12-16T18:12:01Z",
      "byline": "Kiley McDaniel",
      "url": "https://www.espn.com/mlb/story/_/id/50781417/all-prospect-team-top-minor-leaguers"
     },
