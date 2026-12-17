@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:19:57.226Z",
+ "updated": "2026-12-17T20:42:04.958Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -606,6 +606,20 @@
    ],
    "news": [
     {
+     "id": "50811759",
+     "headline": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
+     "published": "2026-12-17T20:17:29Z",
+     "byline": "Nate Taylor",
+     "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
+    },
+    {
+     "id": "50793237",
+     "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+     "published": "2026-12-17T20:16:32Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
+    },
+    {
      "id": "50664996",
      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
      "published": "2026-12-17T04:55:42Z",
@@ -646,20 +660,6 @@
      "published": "2026-12-15T21:45:45Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50726456/new-england-patriots-aj-brown-injury-return"
-    },
-    {
-     "id": "50792168",
-     "headline": "Texans claim former Patriots DL Christian Barmore off waivers",
-     "published": "2026-12-16T00:51:33Z",
-     "byline": "",
-     "url": "https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers"
-    },
-    {
-     "id": "50792130",
-     "headline": "Why A.J. Brown is out for rest of regular season",
-     "published": "2026-12-15T21:59:21Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50792130/why-aj-brown-rest-regular-season"
     }
    ]
   },
@@ -1044,7 +1044,7 @@
     {
      "id": "50800552",
      "headline": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
-     "published": "2026-12-17T10:57:15Z",
+     "published": "2026-12-17T16:43:34Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     },
@@ -1188,6 +1188,13 @@
    "results": [],
    "news": [
     {
+     "id": "50782972",
+     "headline": "State of AL East: Best move, biggest need, who's on the rise and more",
+     "published": "2026-12-17T11:43:09Z",
+     "byline": "Jorge Castillo",
+     "url": "https://www.espn.com/mlb/story/_/id/50782972/al-east-state-yankees-blue-jays-red-sox-orioles-rays"
+    },
+    {
      "id": "50781417",
      "headline": "Kiley McDaniel's 2026 MLB All-Prospect Team",
      "published": "2026-12-16T18:12:01Z",
@@ -1235,13 +1242,6 @@
      "published": "2026-12-02T02:02:28Z",
      "byline": "",
      "url": "https://www.espn.com/mlb/story/_/id/50658708/boston-red-sox-sign-aaron-civale-1-year-deal"
-    },
-    {
-     "id": "50658424",
-     "headline": "Red Sox trade Jarren Duran to Padres for trio of prospects",
-     "published": "2026-12-02T05:08:23Z",
-     "byline": "",
-     "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres"
     }
    ]
   }
