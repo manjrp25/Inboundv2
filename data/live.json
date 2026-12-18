@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:55:47.638Z",
+ "updated": "2026-12-18T04:36:57.927Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -606,18 +606,18 @@
    ],
    "news": [
     {
+     "id": "50793237",
+     "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+     "published": "2026-12-18T03:52:43Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
+    },
+    {
      "id": "50812966",
      "headline": "Tommy DeVito limited to no throws in Thursday's practice",
      "published": "2026-12-17T23:01:33Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50812966/tommy-devito-limited-no-throws-thursday-practice"
-    },
-    {
-     "id": "50793237",
-     "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-     "published": "2026-12-17T22:47:15Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
     },
     {
      "id": "50811759",
@@ -664,49 +664,29 @@
    ]
   },
   "bruins": {
-   "record": "19-13-1",
+   "record": "19-14-1",
    "standing": "5th in Atlantic Division",
    "last": {
-    "id": "401892931",
-    "date": "2026-12-16T00:00Z",
+    "id": "401892946",
+    "date": "2026-12-18T00:00Z",
     "week": null,
     "state": "post",
-    "detail": "Final/OT",
+    "detail": "Final",
     "a": {
-     "abbr": "FLA",
-     "name": "Panthers",
-     "score": 3
+     "abbr": "STL",
+     "name": "Blues",
+     "score": 5
     },
     "h": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 4
+     "score": 3
     },
-    "tv": "TNT",
+    "tv": "ESPN+",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892931/panthers-bruins"
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins"
    },
    "upcoming": [
-    {
-     "id": "401892946",
-     "date": "2026-12-18T00:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/17 - 7:00 PM EST",
-     "a": {
-      "abbr": "STL",
-      "name": "Blues",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 0
-     },
-     "tv": "ESPN+",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins"
-    },
     {
      "id": "401892961",
      "date": "2026-12-19T17:00Z",
@@ -766,6 +746,26 @@
      "tv": "ESPN+",
      "venue": "UBS Arena",
      "link": "https://www.espn.com/nhl/game/_/gameId/401892984/bruins-islanders"
+    },
+    {
+     "id": "401892995",
+     "date": "2026-12-27T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/26 - 7:00 PM EST",
+     "a": {
+      "abbr": "NYI",
+      "name": "Islanders",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins"
     }
    ],
    "results": [
@@ -1038,9 +1038,24 @@
      "us": 4,
      "them": 3,
      "ot": "OT"
+    },
+    {
+     "date": "2026-12-18T00:00Z",
+     "week": null,
+     "opp": "STL",
+     "home": true,
+     "us": 3,
+     "them": 5
     }
    ],
    "news": [
+    {
+     "id": "50814691",
+     "headline": "St. Louis Blues vs. Boston Bruins: Game Highlights",
+     "published": "2026-12-18T02:45:57Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50814691/game-highlights"
+    },
     {
      "id": "50800552",
      "headline": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
@@ -1089,13 +1104,6 @@
      "published": "2026-12-14T10:57:16Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50770616/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50772290",
-     "headline": "Boston Bruins vs. Carolina Hurricanes: Game Highlights",
-     "published": "2026-12-13T20:50:13Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50772290/game-highlights"
     }
    ]
   },
