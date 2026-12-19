@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-18T20:49:25.642Z",
+ "updated": "2026-12-19T05:14:42.445Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "19-8",
+   "record": "20-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910117",
-    "date": "2026-12-17T00:00Z",
+    "id": "401910136",
+    "date": "2026-12-19T00:30Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "WSH",
-     "name": "Wizards",
-     "score": 114
+     "abbr": "UTAH",
+     "name": "Jazz",
+     "score": 129
     },
     "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 119
+     "score": 144
     },
-    "tv": "ESPN",
+    "tv": "NBA League Pass",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910117/wizards-celtics"
+    "link": "https://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics"
    },
    "upcoming": [
-    {
-     "id": "401910136",
-     "date": "2026-12-19T00:30Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/18 - 7:30 PM EST",
-     "a": {
-      "abbr": "UTAH",
-      "name": "Jazz",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 0
-     },
-     "tv": "NBA League Pass",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics"
-    },
     {
      "id": "401910156",
      "date": "2026-12-21T01:00Z",
@@ -105,6 +85,26 @@
      "tv": "ABC",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics"
+    },
+    {
+     "id": "401910208",
+     "date": "2026-12-29T01:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/28 - 8:00 PM EST",
+     "a": {
+      "abbr": "CLE",
+      "name": "Cavaliers",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "tv": "NBC",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics"
     }
    ],
    "results": [
@@ -332,9 +332,31 @@
      "home": true,
      "us": 119,
      "them": 114
+    },
+    {
+     "date": "2026-12-19T00:30Z",
+     "week": null,
+     "opp": "UTAH",
+     "home": true,
+     "us": 144,
+     "them": 129
     }
    ],
    "news": [
+    {
+     "id": "50823309",
+     "headline": "Utah Jazz vs. Boston Celtics: Game Highlights",
+     "published": "2026-12-19T03:08:51Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50823309/game-highlights"
+    },
+    {
+     "id": "50823296",
+     "headline": "Jayson Tatum tallies 35 points, 11 assists in Celtics' big win",
+     "published": "2026-12-19T03:15:32Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50823296/jayson-tatum-tallies-35-points-11-assists-celtics-big-win"
+    },
     {
      "id": "50782048",
      "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
@@ -376,20 +398,6 @@
      "published": "2026-12-16T16:40:45Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
-    },
-    {
-     "id": "50790895",
-     "headline": "NBA trade deadline: Every player who can and cannot be dealt",
-     "published": "2026-12-15T23:12:29Z",
-     "byline": "Bobby Marks",
-     "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
-    },
-    {
-     "id": "50789962",
-     "headline": "Stephen A.: Beware, the Celtics are the best team in the East",
-     "published": "2026-12-15T16:43:59Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50789962/beware-celtics-best-team-east"
     }
    ]
   },
