@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:21:27.427Z",
+ "updated": "2026-12-19T22:27:31.778Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -614,9 +614,16 @@
    ],
    "news": [
     {
+     "id": "50830398",
+     "headline": "Injury updates for the Patriots as they get set to face the Chiefs",
+     "published": "2026-12-19T21:39:57Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50830398/injury-updates-patriots-get-set-face-chiefs"
+    },
+    {
      "id": "50828840",
      "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
-     "published": "2026-12-19T18:58:58Z",
+     "published": "2026-12-19T19:42:26Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf"
     },
@@ -661,60 +668,33 @@
      "published": "2026-12-18T11:00:24Z",
      "byline": "Marc Raimondi",
      "url": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-18T04:32:17Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
     }
    ]
   },
   "bruins": {
-   "record": "19-14-1",
+   "record": "19-15-1",
    "standing": "5th in Atlantic Division",
    "last": {
-    "id": "401892946",
-    "date": "2026-12-18T00:00Z",
+    "id": "401892961",
+    "date": "2026-12-19T17:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "STL",
-     "name": "Blues",
-     "score": 5
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 3
+     "score": 2
+    },
+    "h": {
+     "abbr": "NJ",
+     "name": "Devils",
+     "score": 5
     },
     "tv": "ESPN+",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins"
+    "venue": "Prudential Center",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892961/bruins-devils"
    },
    "upcoming": [
-    {
-     "id": "401892961",
-     "date": "2026-12-19T17:00Z",
-     "week": null,
-     "state": "in",
-     "detail": "11:39 - 3rd",
-     "a": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 1
-     },
-     "h": {
-      "abbr": "NJ",
-      "name": "Devils",
-      "score": 4
-     },
-     "tv": "ESPN+",
-     "venue": "Prudential Center",
-     "link": ""
-    },
     {
      "id": "401892970",
      "date": "2026-12-20T18:00Z",
@@ -774,6 +754,26 @@
      "tv": "ESPN+",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins"
+    },
+    {
+     "id": "401893009",
+     "date": "2026-12-28T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/27 - 7:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "h": {
+      "abbr": "NJ",
+      "name": "Devils",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "Prudential Center",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils"
     }
    ],
    "results": [
@@ -1054,9 +1054,24 @@
      "home": true,
      "us": 3,
      "them": 5
+    },
+    {
+     "date": "2026-12-19T17:00Z",
+     "week": null,
+     "opp": "NJ",
+     "home": false,
+     "us": 2,
+     "them": 5
     }
    ],
    "news": [
+    {
+     "id": "50829336",
+     "headline": "Boston Bruins vs. New Jersey Devils: Game Highlights",
+     "published": "2026-12-19T19:50:54Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50829336/game-highlights"
+    },
     {
      "id": "50820102",
      "headline": "NHL Tonight: From Bruins-Devils through Sharks-Canucks, what to know for every Saturday game",
@@ -1105,13 +1120,6 @@
      "published": "2026-12-16T03:04:29Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50794854/game-highlights"
-    },
-    {
-     "id": "50780742",
-     "headline": "NHL Awards Watch: Cole Hutson-mania has arrived",
-     "published": "2026-12-15T15:45:01Z",
-     "byline": "Greg Wyshynski",
-     "url": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke"
     }
    ]
   },
