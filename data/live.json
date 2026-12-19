@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:14:42.445Z",
+ "updated": "2026-12-19T15:43:27.593Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -614,6 +614,20 @@
    ],
    "news": [
     {
+     "id": "50809979",
+     "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+     "published": "2026-12-19T11:46:24Z",
+     "byline": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
+     "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+     "published": "2026-12-19T11:53:38Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
      "id": "50793237",
      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
      "published": "2026-12-18T19:16:22Z",
@@ -654,20 +668,6 @@
      "published": "2026-12-17T23:01:33Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50812966/tommy-devito-limited-no-throws-thursday-practice"
-    },
-    {
-     "id": "50811759",
-     "headline": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
-     "published": "2026-12-17T21:26:23Z",
-     "byline": "Nate Taylor",
-     "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
-    },
-    {
-     "id": "50803975",
-     "headline": "Why the Pats chose Henderson over Brown for final roster spot",
-     "published": "2026-12-17T00:41:20Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50803975/why-pats-chose-henderson-brown-final-roster-spot"
     }
    ]
   },
@@ -1058,6 +1058,13 @@
    ],
    "news": [
     {
+     "id": "50820102",
+     "headline": "NHL Tonight: From Bruins-Devils through Sharks-Canucks, what to know for every Saturday game",
+     "published": "2026-12-19T11:55:10Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50820102/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50810555",
      "headline": "NHL Power Rankings: A lucky or unlucky player for all 32 teams",
      "published": "2026-12-18T10:43:00Z",
@@ -1105,13 +1112,6 @@
      "published": "2026-12-15T15:45:01Z",
      "byline": "Greg Wyshynski",
      "url": "https://www.espn.com/nhl/story/_/id/50780742/2026-27-nhl-awards-watch-ranking-ballots-hart-norris-calder-vezina-selke"
-    },
-    {
-     "id": "50781797",
-     "headline": "NHL Tonight: Rangers-Devils highlights a massive Tuesday of hockey",
-     "published": "2026-12-15T10:54:02Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50781797/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
