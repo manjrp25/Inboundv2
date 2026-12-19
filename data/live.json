@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:43:27.593Z",
+ "updated": "2026-12-19T19:21:27.427Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -614,6 +614,13 @@
    ],
    "news": [
     {
+     "id": "50828840",
+     "headline": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+     "published": "2026-12-19T18:58:58Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf"
+    },
+    {
      "id": "50809979",
      "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
      "published": "2026-12-19T11:46:24Z",
@@ -661,13 +668,6 @@
      "published": "2026-12-18T04:32:17Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50812966",
-     "headline": "Tommy DeVito limited to no throws in Thursday's practice",
-     "published": "2026-12-17T23:01:33Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50812966/tommy-devito-limited-no-throws-thursday-practice"
     }
    ]
   },
@@ -699,21 +699,21 @@
      "id": "401892961",
      "date": "2026-12-19T17:00Z",
      "week": null,
-     "state": "pre",
-     "detail": "12/19 - 12:00 PM EST",
+     "state": "in",
+     "detail": "11:39 - 3rd",
      "a": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 1
      },
      "h": {
       "abbr": "NJ",
       "name": "Devils",
-      "score": null
+      "score": 4
      },
      "tv": "ESPN+",
      "venue": "Prudential Center",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892961/bruins-devils"
+     "link": ""
     },
     {
      "id": "401892970",
