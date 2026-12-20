@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:47:10.886Z",
+ "updated": "2026-12-20T21:12:42.598Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -614,6 +614,13 @@
    ],
    "news": [
     {
+     "id": "50813336",
+     "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
+     "published": "2026-12-20T19:41:52Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+    },
+    {
      "id": "50780613",
      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
      "published": "2026-12-20T17:12:19Z",
@@ -621,16 +628,9 @@
      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
     },
     {
-     "id": "50813336",
-     "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
-     "published": "2026-12-20T16:41:44Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
-    },
-    {
      "id": "49794361",
      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-     "published": "2026-12-20T11:00:14Z",
+     "published": "2026-12-20T20:45:35Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
@@ -672,49 +672,29 @@
    ]
   },
   "bruins": {
-   "record": "19-15-1",
+   "record": "19-16-1",
    "standing": "5th in Atlantic Division",
    "last": {
-    "id": "401892961",
-    "date": "2026-12-19T17:00Z",
+    "id": "401892970",
+    "date": "2026-12-20T18:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BOS",
-     "name": "Bruins",
-     "score": 2
+     "abbr": "PHI",
+     "name": "Flyers",
+     "score": 4
     },
     "h": {
-     "abbr": "NJ",
-     "name": "Devils",
-     "score": 5
+     "abbr": "BOS",
+     "name": "Bruins",
+     "score": 1
     },
     "tv": "ESPN+",
-    "venue": "Prudential Center",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892961/bruins-devils"
+    "venue": "TD Garden",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892970/flyers-bruins"
    },
    "upcoming": [
-    {
-     "id": "401892970",
-     "date": "2026-12-20T18:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/20 - 1:00 PM EST",
-     "a": {
-      "abbr": "PHI",
-      "name": "Flyers",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 0
-     },
-     "tv": "ESPN+",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892970/flyers-bruins"
-    },
     {
      "id": "401892984",
      "date": "2026-12-23T00:00Z",
@@ -774,6 +754,26 @@
      "tv": "ESPN+",
      "venue": "Prudential Center",
      "link": "https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils"
+    },
+    {
+     "id": "401893032",
+     "date": "2026-12-31T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/30 - 7:30 PM EST",
+     "a": {
+      "abbr": "EDM",
+      "name": "Oilers",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "ESPN+",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins"
     }
    ],
    "results": [
@@ -1062,6 +1062,14 @@
      "home": false,
      "us": 2,
      "them": 5
+    },
+    {
+     "date": "2026-12-20T18:00Z",
+     "week": null,
+     "opp": "PHI",
+     "home": true,
+     "us": 1,
+     "them": 4
     }
    ],
    "news": [
@@ -1212,6 +1220,13 @@
    "results": [],
    "news": [
     {
+     "id": "50838704",
+     "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
+     "published": "2026-12-20T18:57:39Z",
+     "byline": "Alden Gonzalez and Jeff Passan",
+     "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops"
+    },
+    {
      "id": "50782972",
      "headline": "State of AL East: Best move, biggest need, who's on the rise and more",
      "published": "2026-12-17T11:43:09Z",
@@ -1259,13 +1274,6 @@
      "published": "2026-12-02T16:15:41Z",
      "byline": "Kiley McDaniel",
      "url": "https://www.espn.com/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents"
-    },
-    {
-     "id": "50658708",
-     "headline": "Red Sox, looking to boost bullpen, sign Aaron Civale to 1-year deal",
-     "published": "2026-12-02T02:02:28Z",
-     "byline": "",
-     "url": "https://www.espn.com/mlb/story/_/id/50658708/boston-red-sox-sign-aaron-civale-1-year-deal"
     }
    ]
   }
