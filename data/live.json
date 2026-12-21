@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-21T00:27:29.709Z",
+ "updated": "2026-12-21T06:08:38.216Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "20-8",
+   "record": "21-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910136",
-    "date": "2026-12-19T00:30Z",
+    "id": "401910156",
+    "date": "2026-12-21T01:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "UTAH",
-     "name": "Jazz",
-     "score": 129
+     "abbr": "DET",
+     "name": "Pistons",
+     "score": 115
     },
     "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 144
+     "score": 118
     },
     "tv": "NBA League Pass",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910136/jazz-celtics"
+    "link": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics"
    },
    "upcoming": [
-    {
-     "id": "401910156",
-     "date": "2026-12-21T01:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/20 - 8:00 PM EST",
-     "a": {
-      "abbr": "DET",
-      "name": "Pistons",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 0
-     },
-     "tv": "NBA League Pass",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics"
-    },
     {
      "id": "401910175",
      "date": "2026-12-24T00:30Z",
@@ -105,6 +85,26 @@
      "tv": "NBC",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics"
+    },
+    {
+     "id": "401910222",
+     "date": "2026-12-31T01:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "12/30 - 8:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "CHI",
+      "name": "Bulls",
+      "score": null
+     },
+     "tv": "NBA League Pass",
+     "venue": "United Center",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
     }
    ],
    "results": [
@@ -340,9 +340,24 @@
      "home": true,
      "us": 144,
      "them": 129
+    },
+    {
+     "date": "2026-12-21T01:00Z",
+     "week": null,
+     "opp": "DET",
+     "home": true,
+     "us": 118,
+     "them": 115
     }
    ],
    "news": [
+    {
+     "id": "50845104",
+     "headline": "Detroit Pistons vs. Boston Celtics: Game Highlights",
+     "published": "2026-12-21T04:44:41Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50845104/game-highlights"
+    },
     {
      "id": "50823309",
      "headline": "Utah Jazz vs. Boston Celtics: Game Highlights",
@@ -391,13 +406,6 @@
      "published": "2026-12-16T23:46:59Z",
      "byline": "Ryan Hockensmith",
      "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
-    },
-    {
-     "id": "50790752",
-     "headline": "NBA Power Rankings: Every team's most impactful bench player",
-     "published": "2026-12-16T16:40:45Z",
-     "byline": "NBA Insiders",
-     "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
     }
    ]
   },
@@ -614,18 +622,25 @@
    ],
    "news": [
     {
-     "id": "50813336",
-     "headline": "Think pink: Lions CB Khalil Dorsey brings bold style to Week 15 arrivals",
-     "published": "2026-12-21T00:18:53Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+     "published": "2026-12-21T04:55:25Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
     },
     {
      "id": "49545945",
      "headline": "How active NFL players continue to redefine all-time sack list",
-     "published": "2026-12-20T21:53:38Z",
+     "published": "2026-12-21T02:10:16Z",
      "byline": "Sarah Barshop",
      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
+    },
+    {
+     "id": "50813336",
+     "headline": "Think pink: Lions CB Khalil Dorsey brings bold style to Week 15 arrivals",
+     "published": "2026-12-21T00:29:33Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
     },
     {
      "id": "50780613",
@@ -661,19 +676,12 @@
      "published": "2026-12-20T01:35:43Z",
      "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-     "id": "50809979",
-     "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-     "published": "2026-12-20T01:39:06Z",
-     "byline": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
     }
    ]
   },
   "bruins": {
    "record": "19-16-1",
-   "standing": "5th in Atlantic Division",
+   "standing": "6th in Atlantic Division",
    "last": {
     "id": "401892970",
     "date": "2026-12-20T18:00Z",
@@ -1074,6 +1082,13 @@
    ],
    "news": [
     {
+     "id": "50840315",
+     "headline": "Philadelphia Flyers vs. Boston Bruins: Game Highlights",
+     "published": "2026-12-20T20:46:53Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50840315/game-highlights"
+    },
+    {
      "id": "50827932",
      "headline": "NHL Tonight: Morning hockey! Plus keys to all eight other games",
      "published": "2026-12-20T10:55:31Z",
@@ -1121,13 +1136,6 @@
      "published": "2026-12-17T16:43:34Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50790133",
-     "headline": "NHL Tonight: What to watch in Flyers-Rangers, Wednesday's other three games",
-     "published": "2026-12-16T11:08:18Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50790133/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
