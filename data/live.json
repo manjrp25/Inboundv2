@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:08:38.216Z",
+ "updated": "2026-12-21T15:25:30.494Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -352,6 +352,13 @@
    ],
    "news": [
     {
+     "id": "50844983",
+     "headline": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
+     "published": "2026-12-21T15:14:22Z",
+     "byline": "Kalan Hooks",
+     "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance"
+    },
+    {
      "id": "50845104",
      "headline": "Detroit Pistons vs. Boston Celtics: Game Highlights",
      "published": "2026-12-21T04:44:41Z",
@@ -399,13 +406,6 @@
      "published": "2026-12-16T19:41:31Z",
      "byline": "Doug Greenberg",
      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-    },
-    {
-     "id": "50792577",
-     "headline": "The fight life of Celtics coach Joe Mazzulla",
-     "published": "2026-12-16T23:46:59Z",
-     "byline": "Ryan Hockensmith",
-     "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc"
     }
    ]
   },
@@ -622,6 +622,20 @@
    ],
    "news": [
     {
+     "id": "50675992",
+     "headline": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays",
+     "published": "2026-12-21T11:42:26Z",
+     "byline": "Ben Solak",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+     "published": "2026-12-21T11:00:17Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
      "id": "50664996",
      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
      "published": "2026-12-21T04:55:25Z",
@@ -650,11 +664,11 @@
      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
     },
     {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-     "published": "2026-12-20T20:45:35Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+     "id": "50820413",
+     "headline": "Why the Patriots have struggled to recapture their 2025 success this season",
+     "published": "2026-12-21T13:45:50Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff"
     },
     {
      "id": "50820408",
@@ -662,20 +676,6 @@
      "published": "2026-12-20T15:07:11Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50820408/new-england-patriots-notebook-qb-morton-patrick-mahomes"
-    },
-    {
-     "id": "50793237",
-     "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-     "published": "2026-12-20T01:17:55Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
-    },
-    {
-     "id": "50803269",
-     "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-     "published": "2026-12-20T01:35:43Z",
-     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
     }
    ]
   },
