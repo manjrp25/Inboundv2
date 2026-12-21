@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:12:42.598Z",
+ "updated": "2026-12-21T00:27:29.709Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -615,10 +615,17 @@
    "news": [
     {
      "id": "50813336",
-     "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
-     "published": "2026-12-20T19:41:52Z",
+     "headline": "Think pink: Lions CB Khalil Dorsey brings bold style to Week 15 arrivals",
+     "published": "2026-12-21T00:18:53Z",
      "byline": "ESPN Staff",
      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+    },
+    {
+     "id": "49545945",
+     "headline": "How active NFL players continue to redefine all-time sack list",
+     "published": "2026-12-20T21:53:38Z",
+     "byline": "Sarah Barshop",
+     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     },
     {
      "id": "50780613",
@@ -661,13 +668,6 @@
      "published": "2026-12-20T01:39:06Z",
      "byline": "Matt Bowen, Pamela Maldonado, Eric Moody, Ben Solak and Seth Walder",
      "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
-    },
-    {
-     "id": "50830398",
-     "headline": "Injury updates for the Patriots as they get set to face the Chiefs",
-     "published": "2026-12-19T21:39:57Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50830398/injury-updates-patriots-get-set-face-chiefs"
     }
    ]
   },
