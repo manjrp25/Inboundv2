@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:33:24.561Z",
+ "updated": "2026-12-22T10:50:11.275Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -410,49 +410,29 @@
    ]
   },
   "patriots": {
-   "record": "7-6",
+   "record": "8-6",
    "standing": "2nd in AFC East",
    "last": {
-    "id": "401873109",
-    "date": "2026-12-11T01:15Z",
-    "week": 14,
+    "id": "401873139",
+    "date": "2026-12-22T01:15Z",
+    "week": 15,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "MIN",
-     "name": "Vikings",
-     "score": 10
-    },
-    "h": {
      "abbr": "NE",
      "name": "Patriots",
-     "score": 9
+     "score": 23
     },
-    "tv": "Prime Video",
-    "venue": "Gillette Stadium",
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots"
+    "h": {
+     "abbr": "KC",
+     "name": "Chiefs",
+     "score": 20
+    },
+    "tv": "ESPN",
+    "venue": "Arrowhead Stadium",
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
    },
    "upcoming": [
-    {
-     "id": "401873139",
-     "date": "2026-12-22T01:15Z",
-     "week": 15,
-     "state": "in",
-     "detail": "15:00 - 4th",
-     "a": {
-      "abbr": "NE",
-      "name": "Patriots",
-      "score": 13
-     },
-     "h": {
-      "abbr": "KC",
-      "name": "Chiefs",
-      "score": 20
-     },
-     "tv": "ESPN",
-     "venue": "Arrowhead Stadium",
-     "link": ""
-    },
     {
      "id": "401873151",
      "date": "2026-12-27T18:00Z",
@@ -618,9 +598,45 @@
      "home": true,
      "us": 9,
      "them": 10
+    },
+    {
+     "date": "2026-12-22T01:15Z",
+     "week": 15,
+     "opp": "KC",
+     "home": false,
+     "us": 23,
+     "them": 20
     }
    ],
    "news": [
+    {
+     "id": "50855580",
+     "headline": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
+     "published": "2026-12-22T08:57:08Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
+    },
+    {
+     "id": "50854866",
+     "headline": "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
+     "published": "2026-12-22T04:39:18Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50854866/devito-pats-storm-back-stun-chiefs-stay-afc-playoff-race"
+    },
+    {
+     "id": "50853122",
+     "headline": "Patriots shock Chiefs with late TD, improve playoff chances",
+     "published": "2026-12-22T05:30:22Z",
+     "byline": "Mike Reiss and Nate Taylor",
+     "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
+    },
+    {
+     "id": "50854755",
+     "headline": "'Tommy Two Chains!' Manningcast reacts to Tommy DeVito's game-winning TD",
+     "published": "2026-12-22T04:54:43Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50854755/tommy-two-chains-manningcast-reacts-tommy-devito-game-winning-td"
+    },
     {
      "id": "50813336",
      "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
@@ -648,34 +664,6 @@
      "published": "2026-12-21T16:11:48Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "50675992",
-     "headline": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays",
-     "published": "2026-12-21T19:58:24Z",
-     "byline": "Ben Solak",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props"
-    },
-    {
-     "id": "50820413",
-     "headline": "Why the Patriots have struggled to recapture their 2025 success this season",
-     "published": "2026-12-21T17:09:55Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-     "published": "2026-12-21T11:00:17Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-     "id": "49545945",
-     "headline": "How active NFL players continue to redefine all-time sack list",
-     "published": "2026-12-21T02:10:16Z",
-     "byline": "Sarah Barshop",
-     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     }
    ]
   },
