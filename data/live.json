@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:50:11.275Z",
+ "updated": "2026-12-22T17:52:49.764Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -455,10 +455,10 @@
     },
     {
      "id": "401873157",
-     "date": "2027-01-03T05:00Z",
+     "date": "2027-01-04T01:20Z",
      "week": 17,
      "state": "pre",
-     "detail": "TBD",
+     "detail": "1/3 - 8:20 PM EST",
      "a": {
       "abbr": "DEN",
       "name": "Broncos",
@@ -469,7 +469,7 @@
       "name": "Patriots",
       "score": null
      },
-     "tv": "",
+     "tv": "NBC",
      "venue": "Gillette Stadium",
      "link": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots"
     },
@@ -610,16 +610,37 @@
    ],
    "news": [
     {
+     "id": "50857966",
+     "headline": "Why the Patriots 'street fighter' mentality led to a win",
+     "published": "2026-12-22T15:49:12Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50857966/why-patriots-street-fighter-mentality-led-win"
+    },
+    {
+     "id": "50850166",
+     "headline": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
+     "published": "2026-12-22T15:28:24Z",
+     "byline": "NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 15",
+     "published": "2026-12-22T15:05:16Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
      "id": "50855580",
      "headline": "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
-     "published": "2026-12-22T08:57:08Z",
+     "published": "2026-12-22T12:59:37Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50855580/devito-patriots-control-playoff-hopes-upset-chiefs"
     },
     {
      "id": "50854866",
      "headline": "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
-     "published": "2026-12-22T04:39:18Z",
+     "published": "2026-12-22T13:12:42Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50854866/devito-pats-storm-back-stun-chiefs-stay-afc-playoff-race"
     },
@@ -633,7 +654,7 @@
     {
      "id": "50854755",
      "headline": "'Tommy Two Chains!' Manningcast reacts to Tommy DeVito's game-winning TD",
-     "published": "2026-12-22T04:54:43Z",
+     "published": "2026-12-22T13:32:39Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50854755/tommy-two-chains-manningcast-reacts-tommy-devito-game-winning-td"
     },
@@ -643,27 +664,6 @@
      "published": "2026-12-22T00:29:11Z",
      "byline": "ESPN Staff",
      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-21T22:47:53Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50851497",
-     "headline": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
-     "published": "2026-12-21T22:04:30Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50851497/patriots-place-1st-round-pick-caleb-lomu-injured-reserve"
-    },
-    {
-     "id": "50845192",
-     "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
-     "published": "2026-12-21T16:11:48Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
     }
    ]
   },
@@ -700,12 +700,12 @@
      "a": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "NYI",
       "name": "Islanders",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN+",
      "venue": "UBS Arena",
@@ -1070,6 +1070,13 @@
    ],
    "news": [
     {
+     "id": "50850157",
+     "headline": "NHL Tonight: Battle of the Hudson, Knights-Ducks highlight 11-game Tuesday slate",
+     "published": "2026-12-22T11:09:53Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50850157/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50836914",
      "headline": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
      "published": "2026-12-21T11:07:53Z",
@@ -1117,13 +1124,6 @@
      "published": "2026-12-18T15:33:31Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50810183/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50814691",
-     "headline": "St. Louis Blues vs. Boston Bruins: Game Highlights",
-     "published": "2026-12-18T02:45:57Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50814691/game-highlights"
     }
    ]
   },
