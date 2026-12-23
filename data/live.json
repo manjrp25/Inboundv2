@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:09:17.027Z",
+ "updated": "2026-12-23T10:02:36.538Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -442,12 +442,12 @@
      "a": {
       "abbr": "NE",
       "name": "Patriots",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "NYJ",
       "name": "Jets",
-      "score": null
+      "score": 0
      },
      "tv": "CBS",
      "venue": "MetLife Stadium",
@@ -1078,6 +1078,13 @@
    ],
    "news": [
     {
+     "id": "50863932",
+     "headline": "Boston Bruins vs. New York Islanders: Game Highlights",
+     "published": "2026-12-23T02:51:31Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50863932/game-highlights"
+    },
+    {
      "id": "50850157",
      "headline": "NHL Tonight: Battle of the Hudson, Knights-Ducks highlight 11-game Tuesday slate",
      "published": "2026-12-22T11:09:53Z",
@@ -1125,13 +1132,6 @@
      "published": "2026-12-18T10:43:00Z",
      "byline": "Sean Allen and Victoria Matiash",
      "url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
-    },
-    {
-     "id": "50810183",
-     "headline": "NHL Tonight: Hurricanes-Avalanche highlights Friday's eight-game schedule",
-     "published": "2026-12-18T15:33:31Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50810183/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
