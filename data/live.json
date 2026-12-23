@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:49:41.034Z",
+ "updated": "2026-12-23T03:09:17.027Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -353,8 +353,8 @@
    "news": [
     {
      "id": "50860920",
-     "headline": "Diana Taurasi, Derrick Rose among 1st-time HOF candidates",
-     "published": "2026-12-22T20:30:07Z",
+     "headline": "Diana Taurasi, Derrick Rose among 1st-time Hall of Fame candidates",
+     "published": "2026-12-22T22:52:48Z",
      "byline": "",
      "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
     },
@@ -610,9 +610,16 @@
    ],
    "news": [
     {
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+     "published": "2026-12-22T22:57:26Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+    },
+    {
      "id": "50860972",
      "headline": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
-     "published": "2026-12-22T20:37:24Z",
+     "published": "2026-12-22T23:09:07Z",
      "byline": "",
      "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato"
     },
@@ -657,60 +664,33 @@
      "published": "2026-12-22T05:30:22Z",
      "byline": "Mike Reiss and Nate Taylor",
      "url": "https://www.espn.com/nfl/story/_/id/50853122/chiefs-mahomes-walker-lose-devito-patriots-mnf"
-    },
-    {
-     "id": "50854755",
-     "headline": "'Tommy Two Chains!' Manningcast reacts to Tommy DeVito's game-winning TD",
-     "published": "2026-12-22T13:32:39Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50854755/tommy-two-chains-manningcast-reacts-tommy-devito-game-winning-td"
     }
    ]
   },
   "bruins": {
-   "record": "19-16-1",
+   "record": "19-17-1",
    "standing": "6th in Atlantic Division",
    "last": {
-    "id": "401892970",
-    "date": "2026-12-20T18:00Z",
+    "id": "401892984",
+    "date": "2026-12-23T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "PHI",
-     "name": "Flyers",
-     "score": 4
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 1
+     "score": 2
+    },
+    "h": {
+     "abbr": "NYI",
+     "name": "Islanders",
+     "score": 5
     },
     "tv": "ESPN+",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892970/flyers-bruins"
+    "venue": "UBS Arena",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892984/bruins-islanders"
    },
    "upcoming": [
-    {
-     "id": "401892984",
-     "date": "2026-12-23T00:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/22 - 7:00 PM EST",
-     "a": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 0
-     },
-     "h": {
-      "abbr": "NYI",
-      "name": "Islanders",
-      "score": 0
-     },
-     "tv": "ESPN+",
-     "venue": "UBS Arena",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401892984/bruins-islanders"
-    },
     {
      "id": "401892995",
      "date": "2026-12-27T00:00Z",
@@ -770,6 +750,26 @@
      "tv": "ESPN+",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins"
+    },
+    {
+     "id": "401893043",
+     "date": "2027-01-01T20:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/1 - 3:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "h": {
+      "abbr": "CHI",
+      "name": "Blackhawks",
+      "score": null
+     },
+     "tv": "CHSN",
+     "venue": "United Center",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401893043/bruins-blackhawks"
     }
    ],
    "results": [
@@ -1066,6 +1066,14 @@
      "home": true,
      "us": 1,
      "them": 4
+    },
+    {
+     "date": "2026-12-23T00:00Z",
+     "week": null,
+     "opp": "NYI",
+     "home": false,
+     "us": 2,
+     "them": 5
     }
    ],
    "news": [
