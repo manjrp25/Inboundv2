@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:45:17.048Z",
+ "updated": "2026-12-24T21:39:31.544Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -362,8 +362,8 @@
    "news": [
     {
      "id": "50849172",
-     "headline": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
-     "published": "2026-12-24T11:52:11Z",
+     "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+     "published": "2026-12-24T19:18:37Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
     },
@@ -619,6 +619,13 @@
    ],
    "news": [
     {
+     "id": "50860890",
+     "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+     "published": "2026-12-24T21:10:40Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+    },
+    {
      "id": "50868984",
      "headline": "Antonio Brown, putting troubles behind him, tries stand-up comedy",
      "published": "2026-12-24T14:43:15Z",
@@ -666,13 +673,6 @@
      "published": "2026-12-23T11:47:17Z",
      "byline": "",
      "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato"
-    },
-    {
-     "id": "50857966",
-     "headline": "Why the Patriots' 'street fighter' mentality led to a win",
-     "published": "2026-12-24T05:51:37Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50857966/why-patriots-street-fighter-mentality-led-win"
     }
    ]
   },
