@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:03:34.390Z",
+ "updated": "2026-12-24T02:40:01.996Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -30,21 +30,21 @@
      "id": "401910175",
      "date": "2026-12-24T00:30Z",
      "week": null,
-     "state": "pre",
-     "detail": "12/23 - 7:30 PM EST",
+     "state": "in",
+     "detail": "3:43 - 4th",
      "a": {
       "abbr": "POR",
       "name": "Trail Blazers",
-      "score": 0
+      "score": 83
      },
      "h": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": 0
+      "score": 82
      },
      "tv": "NBA League Pass",
      "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics"
+     "link": ""
     },
     {
      "id": "401909098",
