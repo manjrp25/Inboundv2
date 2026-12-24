@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-24T02:40:01.996Z",
+ "updated": "2026-12-24T09:26:22.800Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "21-8",
+   "record": "22-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910156",
-    "date": "2026-12-21T01:00Z",
+    "id": "401910175",
+    "date": "2026-12-24T00:30Z",
     "week": null,
     "state": "post",
-    "detail": "Final",
+    "detail": "Final/OT",
     "a": {
-     "abbr": "DET",
-     "name": "Pistons",
-     "score": 115
+     "abbr": "POR",
+     "name": "Trail Blazers",
+     "score": 104
     },
     "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 118
+     "score": 107
     },
     "tv": "NBA League Pass",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910156/pistons-celtics"
+    "link": "https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics"
    },
    "upcoming": [
-    {
-     "id": "401910175",
-     "date": "2026-12-24T00:30Z",
-     "week": null,
-     "state": "in",
-     "detail": "3:43 - 4th",
-     "a": {
-      "abbr": "POR",
-      "name": "Trail Blazers",
-      "score": 83
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 82
-     },
-     "tv": "NBA League Pass",
-     "venue": "TD Garden",
-     "link": ""
-    },
     {
      "id": "401909098",
      "date": "2026-12-25T19:30Z",
@@ -105,6 +85,26 @@
      "tv": "NBA League Pass",
      "venue": "United Center",
      "link": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
+    },
+    {
+     "id": "401910240",
+     "date": "2027-01-02T02:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/1 - 9:30 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "UTAH",
+      "name": "Jazz",
+      "score": null
+     },
+     "tv": "KJZZ-TV",
+     "venue": "Delta Center",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz"
     }
    ],
    "results": [
@@ -348,9 +348,25 @@
      "home": true,
      "us": 118,
      "them": 115
+    },
+    {
+     "date": "2026-12-24T00:30Z",
+     "week": null,
+     "opp": "POR",
+     "home": true,
+     "us": 107,
+     "them": 104,
+     "ot": "OT"
     }
    ],
    "news": [
+    {
+     "id": "50870807",
+     "headline": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
+     "published": "2026-12-24T03:33:37Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50870807/game-highlights"
+    },
     {
      "id": "44679680",
      "headline": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
@@ -399,13 +415,6 @@
      "published": "2026-12-19T03:15:32Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50823296/jayson-tatum-tallies-35-points-11-assists-celtics-big-win"
-    },
-    {
-     "id": "50782048",
-     "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-     "published": "2026-12-18T12:42:50Z",
-     "byline": "Bobby Marks",
-     "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
     }
    ]
   },
@@ -646,8 +655,8 @@
     },
     {
      "id": "50857966",
-     "headline": "Why the Patriots 'street fighter' mentality led to a win",
-     "published": "2026-12-22T15:49:12Z",
+     "headline": "Why the Patriots' 'street fighter' mentality led to a win",
+     "published": "2026-12-24T05:51:37Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50857966/why-patriots-street-fighter-mentality-led-win"
     },
@@ -1087,7 +1096,7 @@
     {
      "id": "50859053",
      "headline": "World Junior Championship preview: Top contenders, key players to watch",
-     "published": "2026-12-23T20:57:43Z",
+     "published": "2026-12-24T02:55:08Z",
      "byline": "Rachel Kryshak",
      "url": "https://www.espn.com/nhl/story/_/id/50859053/2027-iihf-world-junior-championship-preview-top-players-teams-tournament-schedule"
     },
