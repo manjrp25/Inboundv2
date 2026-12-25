@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00:09.633Z",
+ "updated": "2026-12-25T21:15:38.716Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -30,21 +30,21 @@
      "id": "401909098",
      "date": "2026-12-25T19:30Z",
      "week": null,
-     "state": "pre",
-     "detail": "12/25 - 2:30 PM EST",
+     "state": "in",
+     "detail": "8:24 - 3rd",
      "a": {
       "abbr": "MIA",
       "name": "Heat",
-      "score": 0
+      "score": 41
      },
      "h": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": 0
+      "score": 70
      },
      "tv": "ABC",
      "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics"
+     "link": ""
     },
     {
      "id": "401910208",
@@ -361,6 +361,20 @@
    ],
    "news": [
     {
+     "id": "50875854",
+     "headline": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
+     "published": "2026-12-25T21:05:21Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+    },
+    {
+     "id": "43133002",
+     "headline": "NBA Christmas Day matchups that lived up to the hype",
+     "published": "2026-12-25T16:56:07Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
+    },
+    {
      "id": "50849172",
      "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
      "published": "2026-12-25T01:56:24Z",
@@ -401,20 +415,6 @@
      "published": "2026-12-21T15:20:47Z",
      "byline": "Kalan Hooks",
      "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance"
-    },
-    {
-     "id": "50845104",
-     "headline": "Detroit Pistons vs. Boston Celtics: Game Highlights",
-     "published": "2026-12-21T04:44:41Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50845104/game-highlights"
-    },
-    {
-     "id": "50823309",
-     "headline": "Utah Jazz vs. Boston Celtics: Game Highlights",
-     "published": "2026-12-19T03:08:51Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50823309/game-highlights"
     }
    ]
   },
@@ -619,6 +619,20 @@
    ],
    "news": [
     {
+     "id": "50879573",
+     "headline": "Patriots looking to lighten Rhamondre Stevenson's workload",
+     "published": "2026-12-25T20:38:12Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload"
+    },
+    {
+     "id": "50875482",
+     "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+     "published": "2026-12-25T20:22:01Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
      "id": "50849746",
      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
      "published": "2026-12-25T11:46:47Z",
@@ -654,25 +668,11 @@
      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
     },
     {
-     "id": "50875482",
-     "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-     "published": "2026-12-24T23:59:07Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
      "id": "50875483",
      "headline": "TreVeyon Henderson's return from IR has taken a turn",
      "published": "2026-12-24T23:14:55Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50875483/treveyon-henderson-return-ir-taken-turn"
-    },
-    {
-     "id": "50868984",
-     "headline": "Antonio Brown, putting troubles behind him, tries stand-up comedy",
-     "published": "2026-12-24T14:43:15Z",
-     "byline": "Anthony Olivieri",
-     "url": "https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick"
     }
    ]
   },
