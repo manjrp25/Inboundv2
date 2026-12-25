@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:42:01.733Z",
+ "updated": "2026-12-25T16:00:09.633Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -619,6 +619,34 @@
    ],
    "news": [
     {
+     "id": "50849746",
+     "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+     "published": "2026-12-25T11:46:47Z",
+     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-25T11:38:18Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+     "published": "2026-12-25T11:39:26Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+     "id": "50860995",
+     "headline": "NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big",
+     "published": "2026-12-25T11:00:08Z",
+     "byline": "John Keim",
+     "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents"
+    },
+    {
      "id": "50860890",
      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
      "published": "2026-12-25T03:04:19Z",
@@ -645,34 +673,6 @@
      "published": "2026-12-24T14:43:15Z",
      "byline": "Anthony Olivieri",
      "url": "https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick"
-    },
-    {
-     "id": "50849746",
-     "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-     "published": "2026-12-24T11:35:19Z",
-     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-24T11:10:04Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-     "id": "50858076",
-     "headline": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-     "published": "2026-12-23T20:31:15Z",
-     "byline": "Jeremy Fowler, Dan Graziano and Cameron Wolfe",
-     "url": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026"
-    },
-    {
-     "id": "50860461",
-     "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
-     "published": "2026-12-23T16:44:27Z",
-     "byline": "Matt Bowen",
-     "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026"
     }
    ]
   },
