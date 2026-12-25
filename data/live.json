@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:39:31.544Z",
+ "updated": "2026-12-25T01:52:38.774Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -619,6 +619,20 @@
    ],
    "news": [
     {
+     "id": "50875482",
+     "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+     "published": "2026-12-24T23:59:07Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+     "id": "50875483",
+     "headline": "TreVeyon Henderson's return from IR has taken a turn",
+     "published": "2026-12-24T23:14:55Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50875483/treveyon-henderson-return-ir-taken-turn"
+    },
+    {
      "id": "50860890",
      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
      "published": "2026-12-24T21:10:40Z",
@@ -659,20 +673,6 @@
      "published": "2026-12-23T16:44:27Z",
      "byline": "Matt Bowen",
      "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-     "published": "2026-12-22T22:57:26Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50860972",
-     "headline": "Mike Vrabel dismisses idea that Pats asked Tommy DeVito agent Sean Stellato to tone down persona",
-     "published": "2026-12-23T11:47:17Z",
-     "byline": "",
-     "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato"
     }
    ]
   },
