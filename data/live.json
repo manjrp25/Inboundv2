@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-25T21:15:38.716Z",
+ "updated": "2026-12-26T01:29:48.995Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "22-8",
+   "record": "23-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910175",
-    "date": "2026-12-24T00:30Z",
+    "id": "401909098",
+    "date": "2026-12-25T19:30Z",
     "week": null,
     "state": "post",
-    "detail": "Final/OT",
+    "detail": "Final",
     "a": {
-     "abbr": "POR",
-     "name": "Trail Blazers",
-     "score": 104
+     "abbr": "MIA",
+     "name": "Heat",
+     "score": 85
     },
     "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 107
+     "score": 131
     },
-    "tv": "NBA League Pass",
+    "tv": "ABC",
     "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910175/trail-blazers-celtics"
+    "link": "https://www.espn.com/nba/game/_/gameId/401909098/heat-celtics"
    },
    "upcoming": [
-    {
-     "id": "401909098",
-     "date": "2026-12-25T19:30Z",
-     "week": null,
-     "state": "in",
-     "detail": "8:24 - 3rd",
-     "a": {
-      "abbr": "MIA",
-      "name": "Heat",
-      "score": 41
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 70
-     },
-     "tv": "ABC",
-     "venue": "TD Garden",
-     "link": ""
-    },
     {
      "id": "401910208",
      "date": "2026-12-29T01:00Z",
@@ -105,6 +85,26 @@
      "tv": "KJZZ-TV",
      "venue": "Delta Center",
      "link": "https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz"
+    },
+    {
+     "id": "401910250",
+     "date": "2027-01-03T03:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/2 - 10:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "POR",
+      "name": "Trail Blazers",
+      "score": null
+     },
+     "tv": "NBA TV",
+     "venue": "Moda Center",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910250/celtics-trail-blazers"
     }
    ],
    "results": [
@@ -357,15 +357,44 @@
      "us": 107,
      "them": 104,
      "ot": "OT"
+    },
+    {
+     "date": "2026-12-25T19:30Z",
+     "week": null,
+     "opp": "MIA",
+     "home": true,
+     "us": 131,
+     "them": 85
     }
    ],
    "news": [
     {
+     "id": "50850095",
+     "headline": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
+     "published": "2026-12-26T01:11:43Z",
+     "byline": "Zach Kram",
+     "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
+    },
+    {
      "id": "50875854",
      "headline": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
-     "published": "2026-12-25T21:05:21Z",
+     "published": "2026-12-25T23:07:09Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
+    },
+    {
+     "id": "50880221",
+     "headline": "Celtics run win streak to 11 with blowout victory over Heat",
+     "published": "2026-12-26T00:51:43Z",
+     "byline": "",
+     "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat"
+    },
+    {
+     "id": "50880029",
+     "headline": "Miami Heat vs. Boston Celtics: Game Highlights",
+     "published": "2026-12-25T22:49:13Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50880029/game-highlights"
     },
     {
      "id": "43133002",
@@ -394,27 +423,6 @@
      "published": "2026-12-23T20:13:17Z",
      "byline": "Doug Greenberg",
      "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-    },
-    {
-     "id": "50861617",
-     "headline": "NBA Power Rankings: The holiday wish list for every team",
-     "published": "2026-12-23T12:16:27Z",
-     "byline": "NBA Insiders",
-     "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
-    },
-    {
-     "id": "50860920",
-     "headline": "Diana Taurasi, Derrick Rose among first-time Hall of Fame candidates",
-     "published": "2026-12-23T14:21:47Z",
-     "byline": "",
-     "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
-    },
-    {
-     "id": "50844983",
-     "headline": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
-     "published": "2026-12-21T15:20:47Z",
-     "byline": "Kalan Hooks",
-     "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance"
     }
    ]
   },
@@ -619,6 +627,20 @@
    ],
    "news": [
     {
+     "id": "50875482",
+     "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+     "published": "2026-12-25T23:39:44Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-25T22:40:01Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
      "id": "50879573",
      "headline": "Patriots looking to lighten Rhamondre Stevenson's workload",
      "published": "2026-12-25T20:38:12Z",
@@ -626,25 +648,11 @@
      "url": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload"
     },
     {
-     "id": "50875482",
-     "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
-     "published": "2026-12-25T20:22:01Z",
-     "byline": "ESPN Staff",
-     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
      "id": "50849746",
      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
      "published": "2026-12-25T11:46:47Z",
      "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-25T11:38:18Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     },
     {
      "id": "49794361",
@@ -663,7 +671,7 @@
     {
      "id": "50860890",
      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-     "published": "2026-12-25T03:04:19Z",
+     "published": "2026-12-25T21:35:38Z",
      "byline": "Anthony Gharib",
      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
     },
