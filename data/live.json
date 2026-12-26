@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:29:48.995Z",
+ "updated": "2026-12-26T07:46:06.435Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -371,14 +371,14 @@
     {
      "id": "50850095",
      "headline": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-     "published": "2026-12-26T01:11:43Z",
+     "published": "2026-12-26T06:41:38Z",
      "byline": "Zach Kram",
      "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
     },
     {
      "id": "50875854",
      "headline": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
-     "published": "2026-12-25T23:07:09Z",
+     "published": "2026-12-26T03:35:53Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
     },
@@ -627,6 +627,34 @@
    ],
    "news": [
     {
+     "id": "50849746",
+     "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+     "published": "2026-12-26T03:38:28Z",
+     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-26T03:22:06Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+     "id": "50860890",
+     "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+     "published": "2026-12-26T01:58:35Z",
+     "byline": "Anthony Gharib",
+     "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+    },
+    {
+     "id": "50664996",
+     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes",
+     "published": "2026-12-26T01:53:12Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
+    },
+    {
      "id": "50875482",
      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
      "published": "2026-12-25T23:39:44Z",
@@ -634,25 +662,11 @@
      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
     },
     {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-25T22:40:01Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
      "id": "50879573",
      "headline": "Patriots looking to lighten Rhamondre Stevenson's workload",
      "published": "2026-12-25T20:38:12Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload"
-    },
-    {
-     "id": "50849746",
-     "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-     "published": "2026-12-25T11:46:47Z",
-     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
      "id": "49794361",
@@ -667,20 +681,6 @@
      "published": "2026-12-25T11:00:08Z",
      "byline": "John Keim",
      "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents"
-    },
-    {
-     "id": "50860890",
-     "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-     "published": "2026-12-25T21:35:38Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
-    },
-    {
-     "id": "50875483",
-     "headline": "TreVeyon Henderson's return from IR has taken a turn",
-     "published": "2026-12-24T23:14:55Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50875483/treveyon-henderson-return-ir-taken-turn"
     }
    ]
   },
