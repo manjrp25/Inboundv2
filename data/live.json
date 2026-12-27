@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:15:31.600Z",
+ "updated": "2026-12-27T16:29:06.752Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -627,60 +627,60 @@
    ],
    "news": [
     {
+     "id": "50885832",
+     "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+     "published": "2026-12-27T16:10:59Z",
+     "byline": "Adam Schefter",
+     "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs"
+    },
+    {
+     "id": "50885553",
+     "headline": "Sources: Drake Maye likely to practice next week, could play for Pats in Week 18",
+     "published": "2026-12-27T13:53:14Z",
+     "byline": "Ian Rapoport",
+     "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-27T13:20:33Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+     "id": "50874631",
+     "headline": "Top 10 iconic Super Bowl photos: John Elway, Joe Namath, David Tyree, more",
+     "published": "2026-12-27T11:00:02Z",
+     "byline": "NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch"
+    },
+    {
+     "id": "50849746",
+     "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+     "published": "2026-12-27T13:24:07Z",
+     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
+     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "id": "50885376",
+     "headline": "Patriots-Jets features two breakout rookie LBs: Gabe Jacas and David Bailey",
+     "published": "2026-12-27T11:00:30Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50885376/patriots-jets-week-16-gabe-jacas-david-bailey"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+     "published": "2026-12-27T13:21:35Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
      "id": "50875482",
      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
      "published": "2026-12-26T19:59:29Z",
      "byline": "ESPN Staff",
      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-27T00:45:06Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-     "id": "50845192",
-     "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
-     "published": "2026-12-26T17:55:41Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-     "published": "2026-12-26T13:20:13Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-     "id": "50849746",
-     "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-     "published": "2026-12-26T03:38:28Z",
-     "byline": "NFL Nation, Pamela Maldonado, Eric Moody and Seth Walder",
-     "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-     "id": "50860890",
-     "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-     "published": "2026-12-26T01:58:35Z",
-     "byline": "Anthony Gharib",
-     "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
-    },
-    {
-     "id": "50664996",
-     "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes",
-     "published": "2026-12-26T01:53:12Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas"
-    },
-    {
-     "id": "50879573",
-     "headline": "Patriots looking to lighten Rhamondre Stevenson's workload",
-     "published": "2026-12-25T20:38:12Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload"
     }
    ]
   },
@@ -717,12 +717,12 @@
      "a": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "NJ",
       "name": "Devils",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN+",
      "venue": "Prudential Center",
@@ -1103,6 +1103,13 @@
    ],
    "news": [
     {
+     "id": "50886371",
+     "headline": "NHL Tonight: The feast of seven showdowns? What to watch in each matchup",
+     "published": "2026-12-27T12:18:32Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50886371/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50888445",
      "headline": "New York Islanders vs. Boston Bruins: Game Highlights",
      "published": "2026-12-27T02:51:27Z",
@@ -1150,13 +1157,6 @@
      "published": "2026-12-21T11:07:53Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50840315",
-     "headline": "Philadelphia Flyers vs. Boston Bruins: Game Highlights",
-     "published": "2026-12-20T20:46:53Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50840315/game-highlights"
     }
    ]
   },
