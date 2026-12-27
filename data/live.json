@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:19:20.350Z",
+ "updated": "2026-12-27T09:15:31.600Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -685,49 +685,29 @@
    ]
   },
   "bruins": {
-   "record": "19-17-1",
+   "record": "20-17-1",
    "standing": "6th in Atlantic Division",
    "last": {
-    "id": "401892984",
-    "date": "2026-12-23T00:00Z",
+    "id": "401892995",
+    "date": "2026-12-27T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BOS",
-     "name": "Bruins",
+     "abbr": "NYI",
+     "name": "Islanders",
      "score": 2
     },
     "h": {
-     "abbr": "NYI",
-     "name": "Islanders",
+     "abbr": "BOS",
+     "name": "Bruins",
      "score": 5
     },
     "tv": "ESPN+",
-    "venue": "UBS Arena",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892984/bruins-islanders"
+    "venue": "TD Garden",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins"
    },
    "upcoming": [
-    {
-     "id": "401892995",
-     "date": "2026-12-27T00:00Z",
-     "week": null,
-     "state": "in",
-     "detail": "10:58 - 3rd",
-     "a": {
-      "abbr": "NYI",
-      "name": "Islanders",
-      "score": 1
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 4
-     },
-     "tv": "ESPN+",
-     "venue": "TD Garden",
-     "link": ""
-    },
     {
      "id": "401893009",
      "date": "2026-12-28T00:00Z",
@@ -787,6 +767,26 @@
      "tv": "CHSN",
      "venue": "United Center",
      "link": "https://www.espn.com/nhl/game/_/gameId/401893043/bruins-blackhawks"
+    },
+    {
+     "id": "401893052",
+     "date": "2027-01-03T00:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/2 - 7:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "h": {
+      "abbr": "CBJ",
+      "name": "Blue Jackets",
+      "score": null
+     },
+     "tv": "CBJNHL",
+     "venue": "Nationwide Arena",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401893052/bruins-blue-jackets"
     }
    ],
    "results": [
@@ -1091,9 +1091,24 @@
      "home": false,
      "us": 2,
      "them": 5
+    },
+    {
+     "date": "2026-12-27T00:00Z",
+     "week": null,
+     "opp": "NYI",
+     "home": true,
+     "us": 5,
+     "them": 2
     }
    ],
    "news": [
+    {
+     "id": "50888445",
+     "headline": "New York Islanders vs. Boston Bruins: Game Highlights",
+     "published": "2026-12-27T02:51:27Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50888445/game-highlights"
+    },
     {
      "id": "50878656",
      "headline": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
@@ -1142,13 +1157,6 @@
      "published": "2026-12-20T20:46:53Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50840315/game-highlights"
-    },
-    {
-     "id": "50827932",
-     "headline": "NHL Tonight: Morning hockey! Plus keys to all eight other games",
-     "published": "2026-12-20T10:55:31Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50827932/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
