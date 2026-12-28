@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:49:22.815Z",
+ "updated": "2026-12-28T18:42:22.273Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -35,12 +35,12 @@
      "a": {
       "abbr": "CLE",
       "name": "Cavaliers",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": null
+      "score": 0
      },
      "tv": "NBC",
      "venue": "TD Garden",
@@ -615,6 +615,41 @@
    ],
    "news": [
     {
+     "id": "50902045",
+     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
+     "published": "2026-12-28T18:18:19Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos"
+    },
+    {
+     "id": "50901090",
+     "headline": "Rex gets pure joy out of Jets' shutout of Patriots at Bruschi's expense",
+     "published": "2026-12-28T15:42:02Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50901090/rex-gets-pure-joy-jets-shutout-patriots-bruschi-expense"
+    },
+    {
+     "id": "50892628",
+     "headline": "Sizing up AFC wild-card playoff race: Steelers, Patriots, Browns for two spots",
+     "published": "2026-12-28T16:56:30Z",
+     "byline": "Bill Barnwell",
+     "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+     "published": "2026-12-28T11:00:14Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-28T16:48:32Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
      "id": "50867730",
      "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
      "published": "2026-12-28T05:49:21Z",
@@ -634,41 +669,6 @@
      "published": "2026-12-28T05:02:43Z",
      "byline": "Alex Kennedy and Keith Jenkins",
      "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
-    },
-    {
-     "id": "50876017",
-     "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-     "published": "2026-12-28T04:54:27Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
-    },
-    {
-     "id": "50897604",
-     "headline": "New England Patriots vs New York Jets: Game Highlights",
-     "published": "2026-12-28T03:32:50Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50897604/game-highlights"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-28T02:33:09Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-     "id": "50875482",
-     "headline": "Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals",
-     "published": "2026-12-28T01:24:28Z",
-     "byline": "Cameron Wolfe",
-     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-     "id": "50895971",
-     "headline": "Patriots must reset in the AFC playoff hunt after their brutal 34-0 loss to Jets",
-     "published": "2026-12-28T02:48:28Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt"
     }
    ]
   },
@@ -1099,6 +1099,13 @@
    ],
    "news": [
     {
+     "id": "50891872",
+     "headline": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
+     "published": "2026-12-28T12:38:48Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50891872/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50897412",
      "headline": "Boston Bruins vs. New Jersey Devils: Game Highlights",
      "published": "2026-12-28T02:59:53Z",
@@ -1146,13 +1153,6 @@
      "published": "2026-12-23T02:51:31Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50863932/game-highlights"
-    },
-    {
-     "id": "50850157",
-     "headline": "NHL Tonight: Battle of the Hudson, Knights-Ducks highlight 11-game Tuesday slate",
-     "published": "2026-12-22T11:09:53Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50850157/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
@@ -1245,6 +1245,13 @@
    "results": [],
    "news": [
     {
+     "id": "50867814",
+     "headline": "2027 MLB predictions: One stat to make or break every AL team",
+     "published": "2026-12-28T12:28:57Z",
+     "byline": "David Schoenfield",
+     "url": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break"
+    },
+    {
      "id": "47391685",
      "headline": "Ranking biggest MLB Christmas week moves",
      "published": "2026-12-23T11:52:05Z",
@@ -1254,7 +1261,7 @@
     {
      "id": "50819219",
      "headline": "How Phillies, Angels and Yankees front offices are spending the lockout",
-     "published": "2026-12-21T15:11:47Z",
+     "published": "2026-12-28T16:13:05Z",
      "byline": "Buster Olney",
      "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers"
     },
@@ -1292,13 +1299,6 @@
      "published": "2026-12-02T21:00:48Z",
      "byline": "Alden Gonzalez",
      "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players"
-    },
-    {
-     "id": "50473334",
-     "headline": "2026-27 MLB free agency, trade grades: Offseason analysis",
-     "published": "2026-12-02T18:57:36Z",
-     "byline": "David Schoenfield and Bradford Doolittle",
-     "url": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades"
     }
    ]
   }
