@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:50:13.685Z",
+ "updated": "2026-12-28T07:49:22.815Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -615,107 +615,87 @@
    ],
    "news": [
     {
-     "id": "50896075",
-     "headline": "Patriots get blown out in Week 16",
-     "published": "2026-12-28T00:16:57Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50896075/patriots-get-blown-week-16"
-    },
-    {
-     "id": "50876017",
-     "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-     "published": "2026-12-27T23:20:44Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-27T23:28:39Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-     "id": "50895285",
-     "headline": "Patriots' Williams defends rep after hit on Smith: 'I don't play this game dirty'",
-     "published": "2026-12-27T23:34:58Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50895285/patriots-dt-williams-defends-reputation-hit-qb-smith"
-    },
-    {
      "id": "50867730",
      "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
-     "published": "2026-12-27T22:59:33Z",
+     "published": "2026-12-28T05:49:21Z",
      "byline": "NFL Nation",
      "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
     },
     {
-     "id": "49545945",
-     "headline": "How active NFL players continue to redefine all-time sack list",
-     "published": "2026-12-27T22:17:22Z",
-     "byline": "Sarah Barshop",
-     "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
+     "id": "40994229",
+     "headline": "What are the longest field goals in NFL history?",
+     "published": "2026-12-28T05:05:37Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
     },
     {
-     "id": "50894556",
+     "id": "39286200",
+     "headline": "Who are the winningest NFL coaches of all time?",
+     "published": "2026-12-28T05:02:43Z",
+     "byline": "Alex Kennedy and Keith Jenkins",
+     "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
+    },
+    {
+     "id": "50876017",
+     "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
+     "published": "2026-12-28T04:54:27Z",
+     "byline": "NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+    },
+    {
+     "id": "50897604",
      "headline": "New England Patriots vs New York Jets: Game Highlights",
-     "published": "2026-12-27T21:46:43Z",
+     "published": "2026-12-28T03:32:50Z",
      "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50894556/game-highlights"
+     "url": "https://www.espn.com/video/clip/_/id/50897604/game-highlights"
     },
     {
-     "id": "50893338",
-     "headline": "Jets QB Geno Smith suffers knee injury on low hit by Patriots' Milton Williams",
-     "published": "2026-12-28T00:04:00Z",
-     "byline": "Rich Cimini",
-     "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out"
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-28T02:33:09Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+     "id": "50875482",
+     "headline": "Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals",
+     "published": "2026-12-28T01:24:28Z",
+     "byline": "Cameron Wolfe",
+     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+     "id": "50895971",
+     "headline": "Patriots must reset in the AFC playoff hunt after their brutal 34-0 loss to Jets",
+     "published": "2026-12-28T02:48:28Z",
+     "byline": "Mike Reiss",
+     "url": "https://www.espn.com/nfl/story/_/id/50895971/week-16-new-england-patriots-bad-loss-jets-shutout-playoff-hunt"
     }
    ]
   },
   "bruins": {
-   "record": "20-17-1",
+   "record": "21-17-1",
    "standing": "6th in Atlantic Division",
    "last": {
-    "id": "401892995",
-    "date": "2026-12-27T00:00Z",
+    "id": "401893009",
+    "date": "2026-12-28T00:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "NYI",
-     "name": "Islanders",
-     "score": 2
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Bruins",
-     "score": 5
+     "score": 4
+    },
+    "h": {
+     "abbr": "NJ",
+     "name": "Devils",
+     "score": 1
     },
     "tv": "ESPN+",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401892995/islanders-bruins"
+    "venue": "Prudential Center",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils"
    },
    "upcoming": [
-    {
-     "id": "401893009",
-     "date": "2026-12-28T00:00Z",
-     "week": null,
-     "state": "in",
-     "detail": "End of 1st",
-     "a": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 1
-     },
-     "h": {
-      "abbr": "NJ",
-      "name": "Devils",
-      "score": 1
-     },
-     "tv": "ESPN+",
-     "venue": "Prudential Center",
-     "link": ""
-    },
     {
      "id": "401893032",
      "date": "2026-12-31T00:30Z",
@@ -775,6 +755,26 @@
      "tv": "CBJNHL",
      "venue": "Nationwide Arena",
      "link": "https://www.espn.com/nhl/game/_/gameId/401893052/bruins-blue-jackets"
+    },
+    {
+     "id": "401893075",
+     "date": "2027-01-06T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/5 - 7:30 PM EST",
+     "a": {
+      "abbr": "BUF",
+      "name": "Sabres",
+      "score": null
+     },
+     "h": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "tv": "TNT",
+     "venue": "TD Garden",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401893075/sabres-bruins"
     }
    ],
    "results": [
@@ -1087,9 +1087,24 @@
      "home": true,
      "us": 5,
      "them": 2
+    },
+    {
+     "date": "2026-12-28T00:00Z",
+     "week": null,
+     "opp": "NJ",
+     "home": false,
+     "us": 4,
+     "them": 1
     }
    ],
    "news": [
+    {
+     "id": "50897412",
+     "headline": "Boston Bruins vs. New Jersey Devils: Game Highlights",
+     "published": "2026-12-28T02:59:53Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50897412/game-highlights"
+    },
     {
      "id": "50886371",
      "headline": "NHL Tonight: The feast of seven showdowns? What to watch in each matchup",
@@ -1138,13 +1153,6 @@
      "published": "2026-12-22T11:09:53Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50850157/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50836914",
-     "headline": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
-     "published": "2026-12-21T11:07:53Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
     }
    ]
   },
