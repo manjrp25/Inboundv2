@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:33:50.678Z",
+ "updated": "2026-12-29T22:51:42.157Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -377,6 +377,13 @@
    ],
    "news": [
     {
+     "id": "50913113",
+     "headline": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+     "published": "2026-12-29T22:22:49Z",
+     "byline": "",
+     "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote"
+    },
+    {
      "id": "50900926",
      "headline": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
      "published": "2026-12-29T13:53:46Z",
@@ -424,13 +431,6 @@
      "published": "2026-12-25T16:56:07Z",
      "byline": "Anthony Gharib",
      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype"
-    },
-    {
-     "id": "50849172",
-     "headline": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-     "published": "2026-12-25T01:56:24Z",
-     "byline": "NBA Insiders",
-     "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
     }
    ]
   },
@@ -623,9 +623,23 @@
    ],
    "news": [
     {
+     "id": "28925920",
+     "headline": "Draymond Green latest among athletes to suit up far from where they became stars",
+     "published": "2026-12-29T19:44:49Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams"
+    },
+    {
+     "id": "50910070",
+     "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "published": "2026-12-29T19:19:07Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
+    },
+    {
      "id": "50910655",
      "headline": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
-     "published": "2026-12-29T17:05:23Z",
+     "published": "2026-12-29T17:47:57Z",
      "byline": "Jeff Legwold",
      "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
     },
@@ -638,8 +652,8 @@
     },
     {
      "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-29T11:42:15Z",
+     "headline": "Live tracking 2026 NFL playoff picture post-Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-29T20:07:34Z",
      "byline": "",
      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     },
@@ -663,20 +677,6 @@
      "published": "2026-12-29T00:22:52Z",
      "byline": "Cameron Wolfe",
      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-     "id": "50901579",
-     "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-     "published": "2026-12-29T15:18:17Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "50902321",
-     "headline": "Schefter: Drake Maye has a chance to return in Week 18",
-     "published": "2026-12-28T18:39:34Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50902321/drake-maye-chance-return-week-18"
     }
    ]
   },
