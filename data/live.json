@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:38:31.269Z",
+ "updated": "2026-12-29T17:33:50.678Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -377,6 +377,13 @@
    ],
    "news": [
     {
+     "id": "50900926",
+     "headline": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+     "published": "2026-12-29T13:53:46Z",
+     "byline": "Vincent Goodwill",
+     "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
+    },
+    {
      "id": "50906364",
      "headline": "Cleveland Cavaliers vs. Boston Celtics: Game Highlights",
      "published": "2026-12-29T04:06:46Z",
@@ -424,13 +431,6 @@
      "published": "2026-12-25T01:56:24Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-    },
-    {
-     "id": "50870807",
-     "headline": "Portland Trail Blazers vs. Boston Celtics: Game Highlights",
-     "published": "2026-12-24T03:33:37Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50870807/game-highlights"
     }
    ]
   },
@@ -623,11 +623,39 @@
    ],
    "news": [
     {
+     "id": "50910655",
+     "headline": "Roethlisberger, Gronkowski, Adrian Peterson, Richard Sherman among HOF finalists",
+     "published": "2026-12-29T17:05:23Z",
+     "byline": "Jeff Legwold",
+     "url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists"
+    },
+    {
+     "id": "50902966",
+     "headline": "Seven things Solak thinks for NFL Week 17: Takes on Bowers, Chiefs, Simmons, more",
+     "published": "2026-12-29T16:02:37Z",
+     "byline": "Ben Solak",
+     "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears"
+    },
+    {
      "id": "50725352",
      "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-29T04:31:58Z",
+     "published": "2026-12-29T11:42:15Z",
      "byline": "",
      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+     "id": "50902208",
+     "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+     "published": "2026-12-29T15:52:36Z",
+     "byline": "NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+     "published": "2026-12-29T11:43:03Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
      "id": "50875482",
@@ -639,7 +667,7 @@
     {
      "id": "50901579",
      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-     "published": "2026-12-28T19:19:34Z",
+     "published": "2026-12-29T15:18:17Z",
      "byline": "ESPN",
      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
     },
@@ -649,34 +677,6 @@
      "published": "2026-12-28T18:39:34Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50902321/drake-maye-chance-return-week-18"
-    },
-    {
-     "id": "50902045",
-     "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-     "published": "2026-12-28T19:10:15Z",
-     "byline": "Mike Reiss",
-     "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos"
-    },
-    {
-     "id": "50901090",
-     "headline": "Rex gets pure joy out of Jets' shutout of Patriots at Bruschi's expense",
-     "published": "2026-12-28T15:42:02Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50901090/rex-gets-pure-joy-jets-shutout-patriots-bruschi-expense"
-    },
-    {
-     "id": "50892628",
-     "headline": "Sizing up AFC wild-card playoff race: Steelers, Patriots, Browns for two spots",
-     "published": "2026-12-28T16:56:30Z",
-     "byline": "Bill Barnwell",
-     "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns"
-    },
-    {
-     "id": "49794361",
-     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-     "published": "2026-12-28T11:00:14Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
    ]
   },
@@ -1107,6 +1107,13 @@
    ],
    "news": [
     {
+     "id": "50902066",
+     "headline": "NHL Tonight: Your guide to all 11 games on Tuesday",
+     "published": "2026-12-29T11:14:14Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50902066/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50891872",
      "headline": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
      "published": "2026-12-28T12:38:48Z",
@@ -1154,13 +1161,6 @@
      "published": "2026-12-24T02:55:08Z",
      "byline": "Rachel Kryshak",
      "url": "https://www.espn.com/nhl/story/_/id/50859053/2027-iihf-world-junior-championship-preview-top-players-teams-tournament-schedule"
-    },
-    {
-     "id": "50863932",
-     "headline": "Boston Bruins vs. New York Islanders: Game Highlights",
-     "published": "2026-12-23T02:51:31Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50863932/game-highlights"
     }
    ]
   },
