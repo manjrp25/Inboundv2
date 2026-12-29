@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:42:22.273Z",
+ "updated": "2026-12-29T02:05:54.249Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -30,21 +30,21 @@
      "id": "401910208",
      "date": "2026-12-29T01:00Z",
      "week": null,
-     "state": "pre",
-     "detail": "12/28 - 8:00 PM EST",
+     "state": "in",
+     "detail": "2:36 - 2nd",
      "a": {
       "abbr": "CLE",
       "name": "Cavaliers",
-      "score": 0
+      "score": 47
      },
      "h": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": 0
+      "score": 55
      },
      "tv": "NBC",
      "venue": "TD Garden",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics"
+     "link": ""
     },
     {
      "id": "401910222",
@@ -615,9 +615,37 @@
    ],
    "news": [
     {
+     "id": "50875482",
+     "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
+     "published": "2026-12-29T00:22:52Z",
+     "byline": "Cameron Wolfe",
+     "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+     "published": "2026-12-28T23:20:12Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+     "id": "50901579",
+     "headline": "Week 17 odds for every game: Bears early favorites over Lions",
+     "published": "2026-12-28T19:19:34Z",
+     "byline": "ESPN",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
+    },
+    {
+     "id": "50902321",
+     "headline": "Schefter: Drake Maye has a chance to return in Week 18",
+     "published": "2026-12-28T18:39:34Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50902321/drake-maye-chance-return-week-18"
+    },
+    {
      "id": "50902045",
      "headline": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale",
-     "published": "2026-12-28T18:18:19Z",
+     "published": "2026-12-28T19:10:15Z",
      "byline": "Mike Reiss",
      "url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos"
     },
@@ -641,34 +669,6 @@
      "published": "2026-12-28T11:00:14Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-28T16:48:32Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-     "id": "50867730",
-     "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
-     "published": "2026-12-28T05:49:21Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
-    },
-    {
-     "id": "40994229",
-     "headline": "What are the longest field goals in NFL history?",
-     "published": "2026-12-28T05:05:37Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-     "id": "39286200",
-     "headline": "Who are the winningest NFL coaches of all time?",
-     "published": "2026-12-28T05:02:43Z",
-     "byline": "Alex Kennedy and Keith Jenkins",
-     "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins"
     }
    ]
   },
