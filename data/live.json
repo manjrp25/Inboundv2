@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:17:13.463Z",
+ "updated": "2026-12-30T11:07:15.893Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -467,12 +467,12 @@
      "a": {
       "abbr": "DEN",
       "name": "Broncos",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "NE",
       "name": "Patriots",
-      "score": null
+      "score": 0
      },
      "tv": "NBC",
      "venue": "Gillette Stadium",
