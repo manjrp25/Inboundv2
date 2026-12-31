@@ -1,51 +1,31 @@
 {
- "updated": "2026-12-30T23:56:00.207Z",
+ "updated": "2026-12-31T05:39:25.261Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "24-8",
+   "record": "25-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910208",
-    "date": "2026-12-29T01:00Z",
+    "id": "401910222",
+    "date": "2026-12-31T01:00Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "CLE",
-     "name": "Cavaliers",
-     "score": 120
-    },
-    "h": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 134
+     "score": 115
     },
-    "tv": "NBC",
-    "venue": "TD Garden",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910208/cavaliers-celtics"
+    "h": {
+     "abbr": "CHI",
+     "name": "Bulls",
+     "score": 100
+    },
+    "tv": "NBA League Pass",
+    "venue": "United Center",
+    "link": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
    },
    "upcoming": [
-    {
-     "id": "401910222",
-     "date": "2026-12-31T01:00Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/30 - 8:00 PM EST",
-     "a": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 0
-     },
-     "h": {
-      "abbr": "CHI",
-      "name": "Bulls",
-      "score": 0
-     },
-     "tv": "NBA League Pass",
-     "venue": "United Center",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
-    },
     {
      "id": "401910240",
      "date": "2027-01-02T02:30Z",
@@ -105,6 +85,26 @@
      "tv": "NBA League Pass",
      "venue": "Mortgage Matchup Center",
      "link": "https://www.espn.com/nba/game/_/gameId/401910262/celtics-suns"
+    },
+    {
+     "id": "401910289",
+     "date": "2027-01-08T03:00Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/7 - 10:00 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "LAL",
+      "name": "Lakers",
+      "score": null
+     },
+     "tv": "Prime Video",
+     "venue": "crypto.com Arena",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910289/celtics-lakers"
     }
    ],
    "results": [
@@ -373,9 +373,24 @@
      "home": true,
      "us": 134,
      "them": 120
+    },
+    {
+     "date": "2026-12-31T01:00Z",
+     "week": null,
+     "opp": "CHI",
+     "home": false,
+     "us": 115,
+     "them": 100
     }
    ],
    "news": [
+    {
+     "id": "50926295",
+     "headline": "Boston Celtics vs. Chicago Bulls: Game Highlights",
+     "published": "2026-12-31T03:32:57Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50926295/game-highlights"
+    },
     {
      "id": "44679680",
      "headline": "Updated NBA championship and MVP odds: Warriors' odds shorten following trade",
@@ -424,13 +439,6 @@
      "published": "2026-12-26T06:41:38Z",
      "byline": "Zach Kram",
      "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
-    },
-    {
-     "id": "50875854",
-     "headline": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
-     "published": "2026-12-26T03:35:53Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
     }
    ]
   },
@@ -623,6 +631,13 @@
    ],
    "news": [
     {
+     "id": "50912722",
+     "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
+     "published": "2026-12-31T04:07:14Z",
+     "byline": "NFL Nation",
+     "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players"
+    },
+    {
      "id": "50921863",
      "headline": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams",
      "published": "2026-12-30T20:56:27Z",
@@ -670,60 +685,33 @@
      "published": "2026-12-29T16:02:37Z",
      "byline": "Ben Solak",
      "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears"
-    },
-    {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture post-Week 16: Bracket, seeds, draft order",
-     "published": "2026-12-29T20:07:34Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     }
    ]
   },
   "bruins": {
-   "record": "21-17-1",
+   "record": "21-18-1",
    "standing": "6th in Atlantic Division",
    "last": {
-    "id": "401893009",
-    "date": "2026-12-28T00:00Z",
+    "id": "401893032",
+    "date": "2026-12-31T00:30Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
-     "abbr": "BOS",
-     "name": "Bruins",
+     "abbr": "EDM",
+     "name": "Oilers",
      "score": 4
     },
     "h": {
-     "abbr": "NJ",
-     "name": "Devils",
+     "abbr": "BOS",
+     "name": "Bruins",
      "score": 1
     },
     "tv": "ESPN+",
-    "venue": "Prudential Center",
-    "link": "https://www.espn.com/nhl/game/_/gameId/401893009/bruins-devils"
+    "venue": "TD Garden",
+    "link": "https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins"
    },
    "upcoming": [
-    {
-     "id": "401893032",
-     "date": "2026-12-31T00:30Z",
-     "week": null,
-     "state": "pre",
-     "detail": "12/30 - 7:30 PM EST",
-     "a": {
-      "abbr": "EDM",
-      "name": "Oilers",
-      "score": 0
-     },
-     "h": {
-      "abbr": "BOS",
-      "name": "Bruins",
-      "score": 0
-     },
-     "tv": "ESPN+",
-     "venue": "TD Garden",
-     "link": "https://www.espn.com/nhl/game/_/gameId/401893032/oilers-bruins"
-    },
     {
      "id": "401893043",
      "date": "2027-01-01T20:00Z",
@@ -783,6 +771,26 @@
      "tv": "TNT",
      "venue": "TD Garden",
      "link": "https://www.espn.com/nhl/game/_/gameId/401893075/sabres-bruins"
+    },
+    {
+     "id": "401893082",
+     "date": "2027-01-07T00:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/6 - 7:30 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Bruins",
+      "score": null
+     },
+     "h": {
+      "abbr": "MTL",
+      "name": "Canadiens",
+      "score": null
+     },
+     "tv": "TNT",
+     "venue": "Bell Centre",
+     "link": "https://www.espn.com/nhl/game/_/gameId/401893082/bruins-canadiens"
     }
    ],
    "results": [
@@ -1103,9 +1111,24 @@
      "home": false,
      "us": 4,
      "them": 1
+    },
+    {
+     "date": "2026-12-31T00:30Z",
+     "week": null,
+     "opp": "EDM",
+     "home": true,
+     "us": 1,
+     "them": 4
     }
    ],
    "news": [
+    {
+     "id": "50926411",
+     "headline": "Edmonton Oilers vs. Boston Bruins: Game Highlights",
+     "published": "2026-12-31T03:44:37Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50926411/game-highlights"
+    },
     {
      "id": "50910878",
      "headline": "NHL Tonight: Divisional showdowns top Wednesday's five-game schedule",
@@ -1154,13 +1177,6 @@
      "published": "2026-12-26T12:22:01Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50862846",
-     "headline": "Wysh List: One gift for all 32 NHL teams at the holiday break",
-     "published": "2026-12-23T14:28:44Z",
-     "byline": "Greg Wyshynski",
-     "url": "https://www.espn.com/nhl/story/_/id/50862846/nhl-2026-27-all-32-teams-players-projections-trades-holiday-break"
     }
    ]
   },
