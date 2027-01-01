@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:41:53.122Z",
+ "updated": "2027-01-01T08:55:58.622Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -631,6 +631,13 @@
    ],
    "news": [
     {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+     "published": "2027-01-01T04:53:18Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
      "id": "50932950",
      "headline": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
      "published": "2026-12-31T23:30:55Z",
@@ -638,16 +645,9 @@
      "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17"
     },
     {
-     "id": "50725352",
-     "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
-     "published": "2026-12-31T21:37:25Z",
-     "byline": "",
-     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
      "id": "50914016",
      "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
-     "published": "2026-12-31T21:31:18Z",
+     "published": "2027-01-01T02:33:15Z",
      "byline": "Anthony Gharib",
      "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms"
     },
