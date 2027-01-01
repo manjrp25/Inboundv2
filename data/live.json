@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:55:58.622Z",
+ "updated": "2027-01-01T17:12:35.264Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -35,12 +35,12 @@
      "a": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "UTAH",
       "name": "Jazz",
-      "score": null
+      "score": 0
      },
      "tv": "NBA League Pass",
      "venue": "Delta Center",
@@ -385,6 +385,13 @@
    ],
    "news": [
     {
+     "id": "50920566",
+     "headline": "Seven big questions that will shape the NBA season in 2027",
+     "published": "2027-01-01T16:32:24Z",
+     "byline": "Brian Windhorst",
+     "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics"
+    },
+    {
      "id": "50849986",
      "headline": "The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
      "published": "2026-12-31T12:03:57Z",
@@ -432,13 +439,6 @@
      "published": "2026-12-29T22:57:23Z",
      "byline": "",
      "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote"
-    },
-    {
-     "id": "50900926",
-     "headline": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
-     "published": "2026-12-29T13:53:46Z",
-     "byline": "Vincent Goodwill",
-     "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
     }
    ]
   },
@@ -631,6 +631,27 @@
    ],
    "news": [
     {
+     "id": "50931366",
+     "headline": "Week 17 betting preview: Analysis, best bets and touchdown predictions",
+     "published": "2027-01-01T14:19:37Z",
+     "byline": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50931366/week-17-nfl-odds-best-bets-touchdown-predictions"
+    },
+    {
+     "id": "49794361",
+     "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 17",
+     "published": "2027-01-01T11:32:22Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+     "id": "50922282",
+     "headline": "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
+     "published": "2027-01-01T13:15:16Z",
+     "byline": "NFL Nation, Pamela Maldonado and Seth Walder",
+     "url": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026"
+    },
+    {
      "id": "50725352",
      "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
      "published": "2027-01-01T04:53:18Z",
@@ -664,27 +685,6 @@
      "published": "2026-12-31T11:20:44Z",
      "byline": "Bill Barnwell",
      "url": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell"
-    },
-    {
-     "id": "50912722",
-     "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
-     "published": "2026-12-31T04:07:14Z",
-     "byline": "NFL Nation",
-     "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players"
-    },
-    {
-     "id": "50921863",
-     "headline": "Jets QB Geno Smith: 'No place' in NFL for hit by Patriots' Milton Williams",
-     "published": "2026-12-30T20:56:27Z",
-     "byline": "Rich Cimini",
-     "url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams"
-    },
-    {
-     "id": "50909936",
-     "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
-     "published": "2026-12-30T16:30:00Z",
-     "byline": "Jeremy Fowler and Dan Graziano",
-     "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026"
     }
    ]
   },
@@ -721,12 +721,12 @@
      "a": {
       "abbr": "BOS",
       "name": "Bruins",
-      "score": null
+      "score": 0
      },
      "h": {
       "abbr": "CHI",
       "name": "Blackhawks",
-      "score": null
+      "score": 0
      },
      "tv": "ESPN+",
      "venue": "United Center",
@@ -1123,6 +1123,20 @@
    ],
    "news": [
     {
+     "id": "50931920",
+     "headline": "NHL Power Rankings: The top January game for all 32 teams",
+     "published": "2027-01-01T12:00:19Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50931920/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections"
+    },
+    {
+     "id": "50930824",
+     "headline": "NHL Tonight: What to watch in the first five games of 2027",
+     "published": "2027-01-01T11:55:43Z",
+     "byline": "ESPN staff",
+     "url": "https://www.espn.com/nhl/story/_/id/50930824/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
+    },
+    {
      "id": "50921215",
      "headline": "NHL Tonight: What to watch in the final eight games of 2026",
      "published": "2026-12-31T11:16:26Z",
@@ -1163,20 +1177,6 @@
      "published": "2026-12-28T02:59:53Z",
      "byline": "",
      "url": "https://www.espn.com/video/clip/_/id/50897412/game-highlights"
-    },
-    {
-     "id": "50886371",
-     "headline": "NHL Tonight: The feast of seven showdowns? What to watch in each matchup",
-     "published": "2026-12-27T12:18:32Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50886371/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50888445",
-     "headline": "New York Islanders vs. Boston Bruins: Game Highlights",
-     "published": "2026-12-27T02:51:27Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50888445/game-highlights"
     }
    ]
   },
