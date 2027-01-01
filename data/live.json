@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:40:40.589Z",
+ "updated": "2027-01-01T01:41:53.122Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -631,9 +631,23 @@
    ],
    "news": [
     {
+     "id": "50932950",
+     "headline": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+     "published": "2026-12-31T23:30:55Z",
+     "byline": "ESPN Staff",
+     "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17"
+    },
+    {
+     "id": "50725352",
+     "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+     "published": "2026-12-31T21:37:25Z",
+     "byline": "",
+     "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
      "id": "50914016",
      "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
-     "published": "2026-12-31T20:22:37Z",
+     "published": "2026-12-31T21:31:18Z",
      "byline": "Anthony Gharib",
      "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms"
     },
@@ -671,20 +685,6 @@
      "published": "2026-12-30T16:30:00Z",
      "byline": "Jeremy Fowler and Dan Graziano",
      "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026"
-    },
-    {
-     "id": "50901579",
-     "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-     "published": "2026-12-30T14:22:43Z",
-     "byline": "ESPN",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
-     "id": "28925920",
-     "headline": "Draymond Green latest among athletes to suit up far from where they became stars",
-     "published": "2026-12-29T19:44:49Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams"
     }
    ]
   },
