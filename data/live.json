@@ -1,51 +1,31 @@
 {
- "updated": "2027-01-02T03:09:29.139Z",
+ "updated": "2027-01-02T10:25:05.524Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
-   "record": "25-8",
+   "record": "26-8",
    "standing": "1st in Atlantic Division",
    "last": {
-    "id": "401910222",
-    "date": "2026-12-31T01:00Z",
+    "id": "401910240",
+    "date": "2027-01-02T02:30Z",
     "week": null,
     "state": "post",
     "detail": "Final",
     "a": {
      "abbr": "BOS",
      "name": "Celtics",
-     "score": 115
+     "score": 121
     },
     "h": {
-     "abbr": "CHI",
-     "name": "Bulls",
-     "score": 100
+     "abbr": "UTAH",
+     "name": "Jazz",
+     "score": 107
     },
     "tv": "NBA League Pass",
-    "venue": "United Center",
-    "link": "https://www.espn.com/nba/game/_/gameId/401910222/celtics-bulls"
+    "venue": "Delta Center",
+    "link": "https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz"
    },
    "upcoming": [
-    {
-     "id": "401910240",
-     "date": "2027-01-02T02:30Z",
-     "week": null,
-     "state": "in",
-     "detail": "11:44 - 2nd",
-     "a": {
-      "abbr": "BOS",
-      "name": "Celtics",
-      "score": 35
-     },
-     "h": {
-      "abbr": "UTAH",
-      "name": "Jazz",
-      "score": 30
-     },
-     "tv": "NBA League Pass",
-     "venue": "Delta Center",
-     "link": ""
-    },
     {
      "id": "401910250",
      "date": "2027-01-03T03:00Z",
@@ -105,6 +85,26 @@
      "tv": "Prime Video",
      "venue": "crypto.com Arena",
      "link": "https://www.espn.com/nba/game/_/gameId/401910289/celtics-lakers"
+    },
+    {
+     "id": "401910304",
+     "date": "2027-01-10T03:30Z",
+     "week": null,
+     "state": "pre",
+     "detail": "1/9 - 10:30 PM EST",
+     "a": {
+      "abbr": "BOS",
+      "name": "Celtics",
+      "score": null
+     },
+     "h": {
+      "abbr": "LAC",
+      "name": "Clippers",
+      "score": null
+     },
+     "tv": "ClipperVision",
+     "venue": "Intuit Dome",
+     "link": "https://www.espn.com/nba/game/_/gameId/401910304/celtics-clippers"
     }
    ],
    "results": [
@@ -381,9 +381,31 @@
      "home": false,
      "us": 115,
      "them": 100
+    },
+    {
+     "date": "2027-01-02T02:30Z",
+     "week": null,
+     "opp": "UTAH",
+     "home": false,
+     "us": 121,
+     "them": 107
     }
    ],
    "news": [
+    {
+     "id": "50943121",
+     "headline": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
+     "published": "2027-01-02T06:21:37Z",
+     "byline": "",
+     "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight"
+    },
+    {
+     "id": "50942945",
+     "headline": "Boston Celtics vs. Utah Jazz: Game Highlights",
+     "published": "2027-01-02T05:03:14Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50942945/game-highlights"
+    },
     {
      "id": "50920566",
      "headline": "Seven big questions that will shape the NBA season in 2027",
@@ -425,20 +447,6 @@
      "published": "2026-12-30T19:10:28Z",
      "byline": "NBA Insiders",
      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
-    },
-    {
-     "id": "50910184",
-     "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
-     "published": "2026-12-30T13:19:30Z",
-     "byline": "NBA Insiders",
-     "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
-    },
-    {
-     "id": "50913113",
-     "headline": "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
-     "published": "2026-12-29T22:57:23Z",
-     "byline": "",
-     "url": "https://www.espn.com/nba/story/_/id/50913113/victor-wembanyama-giannis-antetokounmpo-lead-all-star-vote"
     }
    ]
   },
