@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:46:40.877Z",
+ "updated": "2027-01-02T03:09:29.139Z",
  "source": "ESPN public site API",
  "teams": {
   "celtics": {
@@ -30,21 +30,21 @@
      "id": "401910240",
      "date": "2027-01-02T02:30Z",
      "week": null,
-     "state": "pre",
-     "detail": "1/1 - 9:30 PM EST",
+     "state": "in",
+     "detail": "11:44 - 2nd",
      "a": {
       "abbr": "BOS",
       "name": "Celtics",
-      "score": 0
+      "score": 35
      },
      "h": {
       "abbr": "UTAH",
       "name": "Jazz",
-      "score": 0
+      "score": 30
      },
      "tv": "NBA League Pass",
      "venue": "Delta Center",
-     "link": "https://www.espn.com/nba/game/_/gameId/401910240/celtics-jazz"
+     "link": ""
     },
     {
      "id": "401910250",
@@ -1131,6 +1131,20 @@
    ],
    "news": [
     {
+     "id": "50941633",
+     "headline": "Medal-round predictions, top players for the 2027 World Junior Championship",
+     "published": "2027-01-02T01:49:21Z",
+     "byline": "Rachel Kryshak",
+     "url": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks"
+    },
+    {
+     "id": "50940984",
+     "headline": "Boston Bruins vs. Chicago Blackhawks: Game Highlights",
+     "published": "2027-01-01T22:53:09Z",
+     "byline": "",
+     "url": "https://www.espn.com/video/clip/_/id/50940984/game-highlights"
+    },
+    {
      "id": "50931920",
      "headline": "NHL Power Rankings: The top January game for all 32 teams",
      "published": "2027-01-01T12:00:19Z",
@@ -1171,20 +1185,6 @@
      "published": "2026-12-29T11:14:14Z",
      "byline": "ESPN staff",
      "url": "https://www.espn.com/nhl/story/_/id/50902066/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50891872",
-     "headline": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
-     "published": "2026-12-28T12:38:48Z",
-     "byline": "ESPN staff",
-     "url": "https://www.espn.com/nhl/story/_/id/50891872/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting"
-    },
-    {
-     "id": "50897412",
-     "headline": "Boston Bruins vs. New Jersey Devils: Game Highlights",
-     "published": "2026-12-28T02:59:53Z",
-     "byline": "",
-     "url": "https://www.espn.com/video/clip/_/id/50897412/game-highlights"
     }
    ]
   },
